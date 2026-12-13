@@ -10,16 +10,14 @@ namespace Proje_Berk_Serdar
         {
             InitializeComponent();
 
-            SqlConnection baglanti = new SqlConnection(
+                   SqlConnection baglanti = new SqlConnection(
                     @"Data Source=localhost\SQLEXPRESS;
                     Initial Catalog=KlinikVeri1;
                     Integrated Security=True;
                     TrustServerCertificate=True;");
-            baglanti.Open();
-
-            SqlCommand a = new SqlCommand("Select * from hasta", baglanti);
-            SqlDataReader oku = a.ExecuteReader();
-            while (oku.Read()) { }
+                   SqlCommand a = new SqlCommand (" Select * from bilgiler", baglanti);
+                   SqlDataReader oku=a.ExecuteReader ();
+            while (oku.Read()) {}
             oku.Close();
             baglanti.Close();
         }

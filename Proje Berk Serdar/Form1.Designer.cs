@@ -227,7 +227,7 @@ namespace Proje_Berk_Serdar
             button1.BackColor = Color.FromArgb(49, 77, 121);
             button1.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold);
             button1.ForeColor = SystemColors.ButtonHighlight;
-            button1.Location = new Point(305, 268);
+            button1.Location = new Point(412, 265);
             button1.Name = "button1";
             button1.Size = new Size(133, 40);
             button1.TabIndex = 17;
@@ -240,7 +240,7 @@ namespace Proje_Berk_Serdar
             button2.BackColor = Color.FromArgb(49, 77, 121);
             button2.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold);
             button2.ForeColor = SystemColors.ButtonHighlight;
-            button2.Location = new Point(462, 268);
+            button2.Location = new Point(569, 265);
             button2.Name = "button2";
             button2.Size = new Size(133, 40);
             button2.TabIndex = 18;
@@ -356,9 +356,9 @@ namespace Proje_Berk_Serdar
             button3.BackColor = Color.FromArgb(49, 77, 121);
             button3.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 162);
             button3.ForeColor = SystemColors.ControlLightLight;
-            button3.Location = new Point(398, 314);
+            button3.Location = new Point(838, 0);
             button3.Name = "button3";
-            button3.Size = new Size(110, 41);
+            button3.Size = new Size(94, 35);
             button3.TabIndex = 29;
             button3.Text = "Yetkili Giriş";
             button3.UseVisualStyleBackColor = false;
