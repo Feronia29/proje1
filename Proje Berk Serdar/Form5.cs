@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Microsoft.Data.SqlClient;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -14,8 +15,17 @@ namespace Proje_Berk_Serdar
     {
         public Form5()
         {
-            InitializeComponent();
+            InitializeComponent(); 
         }
+                        public class Baglanti
+        {
+            public static SqlConnection baglanti = new SqlConnection(
+                @"Data Source=localhost\SQLEXPRESS;
+                    Initial Catalog=KlinikVeri1;
+                    Integrated Security=True;
+                    TrustServerCertificate=True;");
+        }
+        
 
         private void pictureBox2_Click(object sender, EventArgs e)
         {
@@ -33,7 +43,23 @@ namespace Proje_Berk_Serdar
 
         private void Form5_Load(object sender, EventArgs e)
         {
-            comboBox1.Items.Add(Form6.isim);
+
+        Baglanti.baglanti.Open();
+
+        SqlCommand komut = new SqlCommand("SELECT Hayvanİsim FROM HayvanKayit", Baglanti.baglanti);
+
+        SqlDataReader oku = komut.ExecuteReader();
+
+            while (oku.Read())
+            {
+                comboBox1.Items.Add(oku["Hayvanİsim"].ToString());
+            }
+            oku.Close();
+
+        Baglanti.baglanti.Close();
+
+        
+
         }
 
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)

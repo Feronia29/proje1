@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Microsoft.Data.SqlClient;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -18,10 +19,19 @@ namespace Proje_Berk_Serdar
             InitializeComponent();
 
         }
+        public class Baglanti
+        {
+            public static SqlConnection baglanti = new SqlConnection(
+                @"Data Source=localhost\SQLEXPRESS;
+            Initial Catalog=KlinikVeri1;
+            Integrated Security=True;
+            TrustServerCertificate=True;");
+        }
         public static string isim = "";
-        public static string yas = "";
-
+        public static long yas ;
+        public static string cins = "";
         public static string tur = "";
+        public static string cinsiyet = "";
 
         public static string dosyayolu = "";
         int x;
@@ -62,41 +72,47 @@ namespace Proje_Berk_Serdar
                 label4.Text = "Yaşta harf bulunamaz!";
                 return;
             }
+            else if(radioButton1.Checked == radioButton2.Checked)
+            {
+                label4.Text = "Lütfen cinsiyet seçiniz!";
+                return;
+            }
             if (!imageUploaded)
             {
                 label4.Text = "Lütfen Resim Yükleyiniz!";
                 return;
             }
-            if (radioButton1.Checked)
-            {
-                tur = "Köpek";
 
-            }
-            else if (radioButton2.Checked)
-            {
-                tur = "Kedi";
 
-            }
-            else if (radioButton3.Checked)
-            {
-                tur = "Kuş";
-            }
-            else
-            {
-                label4.Text = "Tür kısmı boş bırakılamaz!";
-                return;
-            }
             MessageBox.Show("Kaydınız Yapıldı!");
+
             label4.Text = "";
             isim = textBox1.Text;
-            yas = textBox2.Text;
+            yas = Convert.ToInt64(textBox2.Text);
+            cins = comboBox1.SelectedText;
+            tur = comboBox2.SelectedText;
+
+            if (radioButton1.Checked == true) { cinsiyet = "Erkek"; } else { cinsiyet = "Dişi"; }
+            Baglanti.baglanti.Open();
+
+            SqlCommand komut = new SqlCommand(
+                "INSERT INTO HayvanKayit (Hayvanİsim,HastaTc,HayvanYaş,HayvanCins,HayvanTür,HayvanCinsiyet) VALUES (@isim,@tc,@yaş,@cins,@tür,@cinsiyet)", Baglanti.baglanti);
+
+            komut.Parameters.AddWithValue("@tc", Form4.tcno);
+            komut.Parameters.AddWithValue("@isim", isim);
+            komut.Parameters.AddWithValue("@yaş", yas);
+            komut.Parameters.AddWithValue("@cins", cins);
+            komut.Parameters.AddWithValue("@tür", tur);
+            komut.Parameters.AddWithValue("@cinsiyet", cinsiyet);
+
+            komut.ExecuteNonQuery();
+
+            Baglanti.baglanti.Close();
             textBox1.Clear();
             textBox2.Clear();
             label4.Text = "";
             pictureBox2.Image = null;
-            radioButton1.Checked = false;
-            radioButton2.Checked = false;
-            radioButton3.Checked = false;
+
         }
 
         private void pictureBox8_Click(object sender, EventArgs e)
@@ -104,6 +120,11 @@ namespace Proje_Berk_Serdar
             Form5 form5 = new Form5();
             form5.Show();
             this.Hide();
+        }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

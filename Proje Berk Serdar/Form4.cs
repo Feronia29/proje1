@@ -5,6 +5,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -17,6 +18,7 @@ namespace Proje_Berk_Serdar
         {
             InitializeComponent();
         }
+        public static long tcno;
         public class Baglanti
         {
             public static SqlConnection baglanti = new SqlConnection(
@@ -29,6 +31,7 @@ namespace Proje_Berk_Serdar
 
         private void button1_Click(object sender, EventArgs e)
         {
+            tcno = Convert.ToInt64(textBox1.Text);
             komut.Parameters.AddWithValue("@tc", textBox1.Text);
             komut.Parameters.AddWithValue("@pin", textBox2.Text);
 

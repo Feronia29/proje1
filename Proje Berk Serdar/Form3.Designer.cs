@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form3));
-            radioButton1 = new RadioButton();
             button1 = new Button();
             textBox1 = new TextBox();
             textBox2 = new TextBox();
@@ -37,27 +36,12 @@
             label1 = new Label();
             label2 = new Label();
             label3 = new Label();
-            radioButton2 = new RadioButton();
-            label4 = new Label();
             pictureBox2 = new PictureBox();
             label5 = new Label();
             pictureBox1 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
-            // 
-            // radioButton1
-            // 
-            radioButton1.AutoSize = true;
-            radioButton1.BackColor = Color.Transparent;
-            radioButton1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            radioButton1.Location = new Point(371, 312);
-            radioButton1.Name = "radioButton1";
-            radioButton1.Size = new Size(53, 19);
-            radioButton1.TabIndex = 0;
-            radioButton1.TabStop = true;
-            radioButton1.Text = "Erkek";
-            radioButton1.UseVisualStyleBackColor = false;
             // 
             // button1
             // 
@@ -127,31 +111,6 @@
             label3.TabIndex = 7;
             label3.Text = "Telefon No:";
             // 
-            // radioButton2
-            // 
-            radioButton2.AutoSize = true;
-            radioButton2.BackColor = Color.Transparent;
-            radioButton2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            radioButton2.Location = new Point(430, 312);
-            radioButton2.Name = "radioButton2";
-            radioButton2.Size = new Size(55, 19);
-            radioButton2.TabIndex = 9;
-            radioButton2.TabStop = true;
-            radioButton2.Text = "Kadın";
-            radioButton2.UseVisualStyleBackColor = false;
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.BackColor = Color.Transparent;
-            label4.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            label4.Location = new Point(373, 294);
-            label4.Name = "label4";
-            label4.Size = new Size(51, 15);
-            label4.TabIndex = 10;
-            label4.Text = "Cinsiyet:";
-            label4.TextAlign = ContentAlignment.TopCenter;
-            // 
             // pictureBox2
             // 
             pictureBox2.BackColor = Color.Transparent;
@@ -194,8 +153,6 @@
             ClientSize = new Size(940, 546);
             Controls.Add(label5);
             Controls.Add(pictureBox2);
-            Controls.Add(label4);
-            Controls.Add(radioButton2);
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
@@ -203,7 +160,6 @@
             Controls.Add(textBox2);
             Controls.Add(textBox1);
             Controls.Add(button1);
-            Controls.Add(radioButton1);
             Controls.Add(pictureBox1);
             Name = "Form3";
             Text = "             ";
@@ -214,8 +170,6 @@
         }
 
         #endregion
-
-        private RadioButton radioButton1;
         private Button button1;
         private TextBox textBox1;
         private TextBox textBox2;
@@ -223,8 +177,6 @@
         private Label label1;
         private Label label2;
         private Label label3;
-        private RadioButton radioButton2;
-        private Label label4;
         private PictureBox pictureBox2;
         private Label label5;
         private PictureBox pictureBox1;

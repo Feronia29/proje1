@@ -38,9 +38,6 @@
             label2 = new Label();
             label3 = new Label();
             textBox2 = new TextBox();
-            radioButton1 = new RadioButton();
-            radioButton2 = new RadioButton();
-            radioButton3 = new RadioButton();
             label4 = new Label();
             pictureBox8 = new PictureBox();
             openFileDialog1 = new OpenFileDialog();
@@ -48,6 +45,8 @@
             comboBox1 = new ComboBox();
             comboBox2 = new ComboBox();
             label5 = new Label();
+            radioButton1 = new RadioButton();
+            radioButton2 = new RadioButton();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
@@ -71,7 +70,7 @@
             button1.Cursor = Cursors.Hand;
             button1.Font = new Font("Segoe UI", 11.25F);
             button1.ForeColor = Color.Snow;
-            button1.Location = new Point(640, 201);
+            button1.Location = new Point(638, 204);
             button1.Name = "button1";
             button1.Size = new Size(102, 49);
             button1.TabIndex = 24;
@@ -146,45 +145,6 @@
             textBox2.Size = new Size(100, 23);
             textBox2.TabIndex = 32;
             // 
-            // radioButton1
-            // 
-            radioButton1.AutoSize = true;
-            radioButton1.BackColor = Color.Transparent;
-            radioButton1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            radioButton1.Location = new Point(64, 361);
-            radioButton1.Name = "radioButton1";
-            radioButton1.Size = new Size(58, 19);
-            radioButton1.TabIndex = 33;
-            radioButton1.TabStop = true;
-            radioButton1.Text = "           ";
-            radioButton1.UseVisualStyleBackColor = false;
-            // 
-            // radioButton2
-            // 
-            radioButton2.AutoSize = true;
-            radioButton2.BackColor = Color.Transparent;
-            radioButton2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            radioButton2.Location = new Point(64, 386);
-            radioButton2.Name = "radioButton2";
-            radioButton2.Size = new Size(58, 19);
-            radioButton2.TabIndex = 34;
-            radioButton2.TabStop = true;
-            radioButton2.Text = "Köpek";
-            radioButton2.UseVisualStyleBackColor = false;
-            // 
-            // radioButton3
-            // 
-            radioButton3.AutoSize = true;
-            radioButton3.BackColor = Color.Transparent;
-            radioButton3.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            radioButton3.Location = new Point(64, 411);
-            radioButton3.Name = "radioButton3";
-            radioButton3.Size = new Size(44, 19);
-            radioButton3.TabIndex = 35;
-            radioButton3.TabStop = true;
-            radioButton3.Text = "Kuş";
-            radioButton3.UseVisualStyleBackColor = false;
-            // 
             // label4
             // 
             label4.AutoSize = true;
@@ -214,7 +174,7 @@
             button2.BackColor = Color.FromArgb(49, 77, 121);
             button2.Font = new Font("Segoe UI", 11.25F);
             button2.ForeColor = Color.Snow;
-            button2.Location = new Point(640, 256);
+            button2.Location = new Point(638, 264);
             button2.Name = "button2";
             button2.Size = new Size(102, 49);
             button2.TabIndex = 42;
@@ -225,10 +185,12 @@
             // comboBox1
             // 
             comboBox1.FormattingEnabled = true;
+            comboBox1.Items.AddRange(new object[] { "Kedi", "Köpek", "Kuş" });
             comboBox1.Location = new Point(357, 201);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(100, 23);
             comboBox1.TabIndex = 43;
+            comboBox1.SelectedIndexChanged += comboBox1_SelectedIndexChanged;
             // 
             // comboBox2
             // 
@@ -249,6 +211,28 @@
             label5.TabIndex = 45;
             label5.Text = "Cins:";
             // 
+            // radioButton1
+            // 
+            radioButton1.AutoSize = true;
+            radioButton1.Location = new Point(357, 308);
+            radioButton1.Name = "radioButton1";
+            radioButton1.Size = new Size(53, 19);
+            radioButton1.TabIndex = 46;
+            radioButton1.TabStop = true;
+            radioButton1.Text = "Erkek";
+            radioButton1.UseVisualStyleBackColor = true;
+            // 
+            // radioButton2
+            // 
+            radioButton2.AutoSize = true;
+            radioButton2.Location = new Point(357, 333);
+            radioButton2.Name = "radioButton2";
+            radioButton2.Size = new Size(44, 19);
+            radioButton2.TabIndex = 47;
+            radioButton2.TabStop = true;
+            radioButton2.Text = "Dişi";
+            radioButton2.UseVisualStyleBackColor = true;
+            // 
             // Form6
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -257,15 +241,14 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(850, 494);
+            Controls.Add(radioButton2);
+            Controls.Add(radioButton1);
             Controls.Add(label5);
             Controls.Add(comboBox2);
             Controls.Add(comboBox1);
             Controls.Add(button2);
             Controls.Add(pictureBox8);
             Controls.Add(label4);
-            Controls.Add(radioButton3);
-            Controls.Add(radioButton2);
-            Controls.Add(radioButton1);
             Controls.Add(textBox2);
             Controls.Add(label3);
             Controls.Add(label2);
@@ -297,9 +280,6 @@
         private Label label2;
         private Label label3;
         private TextBox textBox2;
-        private RadioButton radioButton1;
-        private RadioButton radioButton2;
-        private RadioButton radioButton3;
         private Label label4;
         private PictureBox pictureBox8;
         private OpenFileDialog openFileDialog1;
@@ -307,5 +287,7 @@
         private ComboBox comboBox1;
         private ComboBox comboBox2;
         private Label label5;
+        private RadioButton radioButton1;
+        private RadioButton radioButton2;
     }
 }
