@@ -57,9 +57,9 @@
             // 
             pictureBox1.BackColor = Color.Transparent;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(-3, -4);
+            pictureBox1.Location = new Point(2, 60);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(385, 468);
+            pictureBox1.Size = new Size(382, 316);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 20;
             pictureBox1.TabStop = false;
@@ -130,7 +130,7 @@
             BackColor = Color.PowderBlue;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(905, 552);
+            ClientSize = new Size(1008, 601);
             Controls.Add(label3);
             Controls.Add(pictureBox2);
             Controls.Add(pictureBox1);
