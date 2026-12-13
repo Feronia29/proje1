@@ -42,5 +42,10 @@ namespace Proje_Berk_Serdar
             dataGridView2.Visible = true;
             dataGridView3.Visible = true;
         }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

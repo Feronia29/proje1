@@ -35,8 +35,8 @@ namespace Proje_Berk_Serdar
 
         private void button2_Click(object sender, EventArgs e)
         {
-            
-           
+
+
             if (comboBox1.Text == Form6.isim)
             {
                 dataGridView1.Visible = true;
@@ -78,6 +78,21 @@ namespace Proje_Berk_Serdar
             Form1 form = new Form1();
             form.Show();
             this.Hide();
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

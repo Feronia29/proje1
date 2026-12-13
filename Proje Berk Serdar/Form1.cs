@@ -10,19 +10,18 @@ namespace Proje_Berk_Serdar
         {
             InitializeComponent();
 
-            try
-            {
-                using(var baglanti = new SqlConnection(
-                    @"Data Source=localhost;Initial Catalog=ogrenciler;Integrated Security=True;TrustServerCertificate=True;"))
-                {
-                    baglanti.Open();
-                    MessageBox.Show("Baðlandý!");
-                }
-            }
-            catch (Exception hata)
-            {
-                MessageBox.Show(hata.Message);
-            }
+            SqlConnection baglanti = new SqlConnection(
+                    @"Data Source=localhost\SQLEXPRESS;
+                    Initial Catalog=KlinikVeri1;
+                    Integrated Security=True;
+                    TrustServerCertificate=True;");
+            baglanti.Open();
+
+            SqlCommand a = new SqlCommand("Select * from hasta", baglanti);
+            SqlDataReader oku = a.ExecuteReader();
+            while (oku.Read()) { }
+            oku.Close();
+            baglanti.Close();
         }
 
         private void label1_Click(object sender, EventArgs e)
