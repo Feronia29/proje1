@@ -41,7 +41,9 @@
             label4 = new Label();
             pictureBox2 = new PictureBox();
             label5 = new Label();
+            pictureBox1 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // radioButton1
@@ -49,7 +51,7 @@
             radioButton1.AutoSize = true;
             radioButton1.BackColor = Color.Transparent;
             radioButton1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            radioButton1.Location = new Point(371, 327);
+            radioButton1.Location = new Point(371, 312);
             radioButton1.Name = "radioButton1";
             radioButton1.Size = new Size(53, 19);
             radioButton1.TabIndex = 0;
@@ -87,7 +89,7 @@
             // 
             // textBox3
             // 
-            textBox3.Location = new Point(369, 262);
+            textBox3.Location = new Point(371, 251);
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(208, 23);
             textBox3.TabIndex = 4;
@@ -119,7 +121,7 @@
             label3.AutoSize = true;
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            label3.Location = new Point(369, 244);
+            label3.Location = new Point(369, 233);
             label3.Name = "label3";
             label3.Size = new Size(68, 15);
             label3.TabIndex = 7;
@@ -130,7 +132,7 @@
             radioButton2.AutoSize = true;
             radioButton2.BackColor = Color.Transparent;
             radioButton2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            radioButton2.Location = new Point(428, 327);
+            radioButton2.Location = new Point(430, 312);
             radioButton2.Name = "radioButton2";
             radioButton2.Size = new Size(55, 19);
             radioButton2.TabIndex = 9;
@@ -143,7 +145,7 @@
             label4.AutoSize = true;
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            label4.Location = new Point(369, 309);
+            label4.Location = new Point(373, 294);
             label4.Name = "label4";
             label4.Size = new Size(51, 15);
             label4.TabIndex = 10;
@@ -166,10 +168,21 @@
             // 
             label5.AutoSize = true;
             label5.ForeColor = Color.Red;
-            label5.Location = new Point(371, 259);
+            label5.Location = new Point(373, 334);
             label5.Name = "label5";
             label5.Size = new Size(0, 15);
             label5.TabIndex = 12;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.Transparent;
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(-1, 32);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(366, 338);
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox1.TabIndex = 13;
+            pictureBox1.TabStop = false;
             // 
             // Form3
             // 
@@ -191,9 +204,11 @@
             Controls.Add(textBox1);
             Controls.Add(button1);
             Controls.Add(radioButton1);
+            Controls.Add(pictureBox1);
             Name = "Form3";
             Text = "             ";
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -212,5 +227,6 @@
         private Label label4;
         private PictureBox pictureBox2;
         private Label label5;
+        private PictureBox pictureBox1;
     }
 }

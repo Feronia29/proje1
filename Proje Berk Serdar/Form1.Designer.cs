@@ -34,7 +34,6 @@ namespace Proje_Berk_Serdar
             label3 = new Label();
             label4 = new Label();
             label5 = new Label();
-            label6 = new Label();
             label7 = new Label();
             label8 = new Label();
             label9 = new Label();
@@ -52,6 +51,7 @@ namespace Proje_Berk_Serdar
             pictureBox8 = new PictureBox();
             button3 = new Button();
             pictureBox1 = new PictureBox();
+            label6 = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
@@ -61,7 +61,7 @@ namespace Proje_Berk_Serdar
             // label2
             // 
             label2.AutoSize = true;
-            label2.BackColor = Color.CadetBlue;
+            label2.BackColor = Color.LightSeaGreen;
             label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold | FontStyle.Underline);
             label2.ForeColor = Color.FromArgb(45, 77, 113);
             label2.Location = new Point(95, 394);
@@ -73,9 +73,9 @@ namespace Proje_Berk_Serdar
             // label3
             // 
             label3.AutoSize = true;
-            label3.BackColor = Color.CadetBlue;
+            label3.BackColor = Color.LightSeaGreen;
             label3.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label3.ForeColor = Color.Gainsboro;
+            label3.ForeColor = Color.FromArgb(45, 77, 113);
             label3.Location = new Point(12, 426);
             label3.Name = "label3";
             label3.Size = new Size(69, 17);
@@ -85,9 +85,9 @@ namespace Proje_Berk_Serdar
             // label4
             // 
             label4.AutoSize = true;
-            label4.BackColor = Color.CadetBlue;
+            label4.BackColor = Color.LightSeaGreen;
             label4.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label4.ForeColor = Color.Gainsboro;
+            label4.ForeColor = Color.FromArgb(45, 77, 113);
             label4.Location = new Point(12, 453);
             label4.Name = "label4";
             label4.Size = new Size(108, 17);
@@ -97,31 +97,19 @@ namespace Proje_Berk_Serdar
             // label5
             // 
             label5.AutoSize = true;
-            label5.BackColor = Color.CadetBlue;
+            label5.BackColor = Color.LightSeaGreen;
             label5.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label5.ForeColor = Color.Gainsboro;
+            label5.ForeColor = Color.FromArgb(45, 77, 113);
             label5.Location = new Point(12, 481);
             label5.Name = "label5";
             label5.Size = new Size(125, 17);
             label5.TabIndex = 8;
             label5.Text = "-Veteriner Ultrason";
             // 
-            // label6
-            // 
-            label6.AutoSize = true;
-            label6.BackColor = Color.CadetBlue;
-            label6.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label6.ForeColor = Color.Gainsboro;
-            label6.Location = new Point(201, 509);
-            label6.Name = "label6";
-            label6.Size = new Size(119, 17);
-            label6.TabIndex = 9;
-            label6.Text = "-7/24 Acil Hizmeti";
-            // 
             // label7
             // 
             label7.AutoSize = true;
-            label7.BackColor = Color.CadetBlue;
+            label7.BackColor = Color.LightSeaGreen;
             label7.Font = new Font("Segoe UI", 12F, FontStyle.Bold | FontStyle.Underline);
             label7.ForeColor = Color.FromArgb(45, 77, 113);
             label7.Location = new Point(419, 394);
@@ -133,10 +121,10 @@ namespace Proje_Berk_Serdar
             // label8
             // 
             label8.AutoSize = true;
-            label8.BackColor = Color.CadetBlue;
+            label8.BackColor = Color.LightSeaGreen;
             label8.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label8.ForeColor = Color.Gainsboro;
-            label8.Location = new Point(419, 481);
+            label8.ForeColor = Color.FromArgb(45, 77, 113);
+            label8.Location = new Point(419, 453);
             label8.Name = "label8";
             label8.Size = new Size(141, 17);
             label8.TabIndex = 11;
@@ -146,10 +134,10 @@ namespace Proje_Berk_Serdar
             // label9
             // 
             label9.AutoSize = true;
-            label9.BackColor = Color.CadetBlue;
+            label9.BackColor = Color.LightSeaGreen;
             label9.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label9.ForeColor = Color.Gainsboro;
-            label9.Location = new Point(419, 453);
+            label9.ForeColor = Color.FromArgb(45, 77, 113);
+            label9.Location = new Point(419, 426);
             label9.Name = "label9";
             label9.Size = new Size(103, 17);
             label9.TabIndex = 12;
@@ -158,9 +146,9 @@ namespace Proje_Berk_Serdar
             // label10
             // 
             label10.AutoSize = true;
-            label10.BackColor = Color.CadetBlue;
+            label10.BackColor = Color.LightSeaGreen;
             label10.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label10.ForeColor = Color.Gainsboro;
+            label10.ForeColor = Color.FromArgb(45, 77, 113);
             label10.Location = new Point(201, 426);
             label10.Name = "label10";
             label10.Size = new Size(70, 17);
@@ -170,9 +158,9 @@ namespace Proje_Berk_Serdar
             // label11
             // 
             label11.AutoSize = true;
-            label11.BackColor = Color.CadetBlue;
+            label11.BackColor = Color.LightSeaGreen;
             label11.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label11.ForeColor = Color.Gainsboro;
+            label11.ForeColor = Color.FromArgb(45, 77, 113);
             label11.Location = new Point(201, 453);
             label11.Name = "label11";
             label11.Size = new Size(190, 17);
@@ -182,9 +170,9 @@ namespace Proje_Berk_Serdar
             // label12
             // 
             label12.AutoSize = true;
-            label12.BackColor = Color.CadetBlue;
+            label12.BackColor = Color.LightSeaGreen;
             label12.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label12.ForeColor = Color.Gainsboro;
+            label12.ForeColor = Color.FromArgb(45, 77, 113);
             label12.Location = new Point(201, 481);
             label12.Name = "label12";
             label12.Size = new Size(98, 17);
@@ -195,9 +183,9 @@ namespace Proje_Berk_Serdar
             // label13
             // 
             label13.AutoSize = true;
-            label13.BackColor = Color.CadetBlue;
+            label13.BackColor = Color.LightSeaGreen;
             label13.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label13.ForeColor = Color.Gainsboro;
+            label13.ForeColor = Color.FromArgb(45, 77, 113);
             label13.Location = new Point(12, 509);
             label13.Name = "label13";
             label13.Size = new Size(110, 17);
@@ -209,9 +197,9 @@ namespace Proje_Berk_Serdar
             button1.BackColor = Color.FromArgb(49, 77, 121);
             button1.Font = new Font("Segoe UI", 11.25F);
             button1.ForeColor = SystemColors.ButtonHighlight;
-            button1.Location = new Point(337, 335);
+            button1.Location = new Point(323, 268);
             button1.Name = "button1";
-            button1.Size = new Size(110, 40);
+            button1.Size = new Size(134, 50);
             button1.TabIndex = 17;
             button1.Text = "Hasta Giriş";
             button1.UseVisualStyleBackColor = false;
@@ -222,9 +210,9 @@ namespace Proje_Berk_Serdar
             button2.BackColor = Color.FromArgb(49, 77, 121);
             button2.Font = new Font("Segoe UI", 11.25F);
             button2.ForeColor = SystemColors.ButtonHighlight;
-            button2.Location = new Point(492, 335);
+            button2.Location = new Point(486, 268);
             button2.Name = "button2";
-            button2.Size = new Size(115, 40);
+            button2.Size = new Size(134, 50);
             button2.TabIndex = 18;
             button2.Text = "Kayıt Ol";
             button2.UseVisualStyleBackColor = false;
@@ -233,7 +221,7 @@ namespace Proje_Berk_Serdar
             // label14
             // 
             label14.AutoSize = true;
-            label14.BackColor = Color.CadetBlue;
+            label14.BackColor = Color.LightSeaGreen;
             label14.Font = new Font("Segoe UI", 12F, FontStyle.Bold | FontStyle.Underline);
             label14.ForeColor = Color.FromArgb(45, 77, 113);
             label14.Location = new Point(650, 394);
@@ -245,9 +233,9 @@ namespace Proje_Berk_Serdar
             // label15
             // 
             label15.AutoSize = true;
-            label15.BackColor = Color.CadetBlue;
+            label15.BackColor = Color.LightSeaGreen;
             label15.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label15.ForeColor = Color.Gainsboro;
+            label15.ForeColor = Color.FromArgb(45, 77, 113);
             label15.Location = new Point(650, 426);
             label15.Name = "label15";
             label15.Size = new Size(142, 17);
@@ -257,9 +245,9 @@ namespace Proje_Berk_Serdar
             // label16
             // 
             label16.AutoSize = true;
-            label16.BackColor = Color.CadetBlue;
+            label16.BackColor = Color.LightSeaGreen;
             label16.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
-            label16.ForeColor = Color.Gainsboro;
+            label16.ForeColor = Color.FromArgb(45, 77, 113);
             label16.Location = new Point(650, 453);
             label16.Name = "label16";
             label16.Size = new Size(204, 17);
@@ -268,7 +256,7 @@ namespace Proje_Berk_Serdar
             // 
             // pictureBox6
             // 
-            pictureBox6.BackColor = Color.CadetBlue;
+            pictureBox6.BackColor = Color.LightSeaGreen;
             pictureBox6.Location = new Point(1, 381);
             pictureBox6.Name = "pictureBox6";
             pictureBox6.Size = new Size(957, 207);
@@ -308,19 +296,33 @@ namespace Proje_Berk_Serdar
             // 
             // pictureBox1
             // 
-            pictureBox1.BackgroundImageLayout = ImageLayout.None;
-            pictureBox1.Location = new Point(2, -46);
+            pictureBox1.BackColor = Color.Transparent;
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(-17, 25);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(926, 533);
+            pictureBox1.Size = new Size(382, 316);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 30;
             pictureBox1.TabStop = false;
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.BackColor = Color.LightSeaGreen;
+            label6.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
+            label6.ForeColor = Color.FromArgb(45, 77, 113);
+            label6.Location = new Point(201, 509);
+            label6.Name = "label6";
+            label6.Size = new Size(119, 17);
+            label6.TabIndex = 9;
+            label6.Text = "-7/24 Acil Hizmeti";
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
+            BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(924, 583);
             Controls.Add(button3);
@@ -367,7 +369,6 @@ namespace Proje_Berk_Serdar
         private Label label3;
         private Label label4;
         private Label label5;
-        private Label label6;
         private Label label7;
         private Label label8;
         private Label label9;
@@ -385,6 +386,6 @@ namespace Proje_Berk_Serdar
         private PictureBox pictureBox8;
         private Button button3;
         private PictureBox pictureBox1;
-        private PictureBox pictureBox2;
+        private Label label6;
     }
 }

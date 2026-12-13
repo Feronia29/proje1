@@ -256,7 +256,7 @@
             BackColor = Color.PowderBlue;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(850, 494);
             Controls.Add(label5);
             Controls.Add(comboBox2);
             Controls.Add(comboBox1);

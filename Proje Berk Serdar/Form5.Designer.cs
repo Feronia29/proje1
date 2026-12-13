@@ -65,13 +65,14 @@
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
             pictureBox1.Location = new Point(-4, -26);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(240, 298);
+            pictureBox1.Size = new Size(290, 351);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 21;
             pictureBox1.TabStop = false;
             // 
             // pictureBox2
             // 
+            pictureBox2.BackColor = Color.Transparent;
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
             pictureBox2.Location = new Point(12, 12);
             pictureBox2.Name = "pictureBox2";
@@ -83,7 +84,7 @@
             // 
             // pictureBox3
             // 
-            pictureBox3.BackColor = Color.MintCream;
+            pictureBox3.BackColor = Color.LavenderBlush;
             pictureBox3.Location = new Point(518, 62);
             pictureBox3.Name = "pictureBox3";
             pictureBox3.Size = new Size(232, 192);
@@ -97,7 +98,7 @@
             button1.Cursor = Cursors.Hand;
             button1.Font = new Font("Segoe UI", 11.25F);
             button1.ForeColor = Color.Snow;
-            button1.Location = new Point(306, 148);
+            button1.Location = new Point(306, 192);
             button1.Name = "button1";
             button1.Size = new Size(116, 48);
             button1.TabIndex = 26;
@@ -109,7 +110,7 @@
             // 
             comboBox1.FormattingEnabled = true;
             comboBox1.Items.AddRange(new object[] { "BONCUK", "EGE", "ALİBO" });
-            comboBox1.Location = new Point(284, 65);
+            comboBox1.Location = new Point(282, 100);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(159, 23);
             comboBox1.TabIndex = 27;
@@ -121,7 +122,7 @@
             button2.Cursor = Cursors.Hand;
             button2.Font = new Font("Segoe UI", 11.25F);
             button2.ForeColor = Color.Snow;
-            button2.Location = new Point(306, 94);
+            button2.Location = new Point(306, 129);
             button2.Name = "button2";
             button2.Size = new Size(116, 48);
             button2.TabIndex = 28;
@@ -131,7 +132,7 @@
             // 
             // pictureBox4
             // 
-            pictureBox4.BackColor = Color.White;
+            pictureBox4.BackColor = Color.LavenderBlush;
             pictureBox4.Location = new Point(-4, 314);
             pictureBox4.Name = "pictureBox4";
             pictureBox4.Size = new Size(848, 197);
