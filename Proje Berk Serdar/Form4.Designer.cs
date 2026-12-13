@@ -43,6 +43,7 @@
             // 
             // pictureBox2
             // 
+            pictureBox2.BackColor = Color.Transparent;
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
             pictureBox2.Location = new Point(12, 12);
             pictureBox2.Name = "pictureBox2";
@@ -54,10 +55,11 @@
             // 
             // pictureBox1
             // 
+            pictureBox1.BackColor = Color.Transparent;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(-1, -26);
+            pictureBox1.Location = new Point(3, 0);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(338, 429);
+            pictureBox1.Size = new Size(366, 447);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 20;
             pictureBox1.TabStop = false;
@@ -65,8 +67,9 @@
             // label2
             // 
             label2.AutoSize = true;
+            label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            label2.Location = new Point(375, 136);
+            label2.Location = new Point(434, 239);
             label2.Name = "label2";
             label2.Size = new Size(71, 15);
             label2.TabIndex = 18;
@@ -75,8 +78,9 @@
             // label1
             // 
             label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            label1.Location = new Point(375, 88);
+            label1.Location = new Point(434, 162);
             label1.Name = "label1";
             label1.Size = new Size(81, 15);
             label1.TabIndex = 17;
@@ -84,7 +88,7 @@
             // 
             // textBox2
             // 
-            textBox2.Location = new Point(375, 154);
+            textBox2.Location = new Point(434, 257);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(208, 23);
             textBox2.TabIndex = 15;
@@ -92,7 +96,7 @@
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(375, 106);
+            textBox1.Location = new Point(434, 190);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(208, 23);
             textBox1.TabIndex = 14;
@@ -102,7 +106,7 @@
             button1.BackColor = Color.FromArgb(49, 77, 121);
             button1.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             button1.ForeColor = Color.Snow;
-            button1.Location = new Point(426, 193);
+            button1.Location = new Point(472, 298);
             button1.Name = "button1";
             button1.Size = new Size(111, 51);
             button1.TabIndex = 13;
@@ -124,7 +128,9 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.PowderBlue;
-            ClientSize = new Size(722, 424);
+            BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(905, 552);
             Controls.Add(label3);
             Controls.Add(pictureBox2);
             Controls.Add(pictureBox1);

@@ -30,7 +30,6 @@ namespace Proje_Berk_Serdar
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
-            pictureBox1 = new PictureBox();
             label2 = new Label();
             label3 = new Label();
             label4 = new Label();
@@ -48,32 +47,16 @@ namespace Proje_Berk_Serdar
             label14 = new Label();
             label15 = new Label();
             label16 = new Label();
-            pictureBox2 = new PictureBox();
-            pictureBox3 = new PictureBox();
-            pictureBox4 = new PictureBox();
             pictureBox6 = new PictureBox();
             pictureBox7 = new PictureBox();
             pictureBox8 = new PictureBox();
             button3 = new Button();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
+            pictureBox1 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
-            // 
-            // pictureBox1
-            // 
-            pictureBox1.BackColor = Color.Transparent;
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(-22, -55);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(284, 430);
-            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox1.TabIndex = 0;
-            pictureBox1.TabStop = false;
             // 
             // label2
             // 
@@ -153,7 +136,7 @@ namespace Proje_Berk_Serdar
             label8.BackColor = Color.CadetBlue;
             label8.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold | FontStyle.Underline);
             label8.ForeColor = Color.Gainsboro;
-            label8.Location = new Point(419, 426);
+            label8.Location = new Point(419, 481);
             label8.Name = "label8";
             label8.Size = new Size(141, 17);
             label8.TabIndex = 11;
@@ -226,7 +209,7 @@ namespace Proje_Berk_Serdar
             button1.BackColor = Color.FromArgb(49, 77, 121);
             button1.Font = new Font("Segoe UI", 11.25F);
             button1.ForeColor = SystemColors.ButtonHighlight;
-            button1.Location = new Point(412, 265);
+            button1.Location = new Point(337, 335);
             button1.Name = "button1";
             button1.Size = new Size(110, 40);
             button1.TabIndex = 17;
@@ -239,9 +222,9 @@ namespace Proje_Berk_Serdar
             button2.BackColor = Color.FromArgb(49, 77, 121);
             button2.Font = new Font("Segoe UI", 11.25F);
             button2.ForeColor = SystemColors.ButtonHighlight;
-            button2.Location = new Point(569, 265);
+            button2.Location = new Point(492, 335);
             button2.Name = "button2";
-            button2.Size = new Size(114, 40);
+            button2.Size = new Size(115, 40);
             button2.TabIndex = 18;
             button2.Text = "Kayıt Ol";
             button2.UseVisualStyleBackColor = false;
@@ -283,36 +266,6 @@ namespace Proje_Berk_Serdar
             label16.TabIndex = 21;
             label16.Text = "Pazartesi - Pazar / 08.30 - 18.30 ";
             // 
-            // pictureBox2
-            // 
-            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(285, 47);
-            pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(180, 180);
-            pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox2.TabIndex = 22;
-            pictureBox2.TabStop = false;
-            // 
-            // pictureBox3
-            // 
-            pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
-            pictureBox3.Location = new Point(462, 47);
-            pictureBox3.Name = "pictureBox3";
-            pictureBox3.Size = new Size(180, 180);
-            pictureBox3.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox3.TabIndex = 23;
-            pictureBox3.TabStop = false;
-            // 
-            // pictureBox4
-            // 
-            pictureBox4.Image = (Image)resources.GetObject("pictureBox4.Image");
-            pictureBox4.Location = new Point(639, 47);
-            pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(180, 180);
-            pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox4.TabIndex = 24;
-            pictureBox4.TabStop = false;
-            // 
             // pictureBox6
             // 
             pictureBox6.BackColor = Color.CadetBlue;
@@ -343,30 +296,36 @@ namespace Proje_Berk_Serdar
             // button3
             // 
             button3.BackColor = Color.FromArgb(49, 77, 121);
-            button3.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 162);
-            button3.ForeColor = SystemColors.ControlLightLight;
-            button3.Location = new Point(838, 3);
+            button3.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 162);
+            button3.ForeColor = Color.Snow;
+            button3.Location = new Point(795, 12);
             button3.Name = "button3";
-            button3.Size = new Size(94, 35);
+            button3.Size = new Size(117, 40);
             button3.TabIndex = 29;
             button3.Text = "Yetkili Giriş";
             button3.UseVisualStyleBackColor = false;
             button3.Click += button3_Click;
             // 
+            // pictureBox1
+            // 
+            pictureBox1.BackgroundImageLayout = ImageLayout.None;
+            pictureBox1.Location = new Point(2, -46);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(926, 533);
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox1.TabIndex = 30;
+            pictureBox1.TabStop = false;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.PowderBlue;
-            BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
+            BackColor = Color.White;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(931, 580);
+            ClientSize = new Size(924, 583);
             Controls.Add(button3);
             Controls.Add(pictureBox8);
             Controls.Add(pictureBox7);
-            Controls.Add(pictureBox4);
-            Controls.Add(pictureBox3);
-            Controls.Add(pictureBox2);
             Controls.Add(label16);
             Controls.Add(label15);
             Controls.Add(label14);
@@ -384,18 +343,15 @@ namespace Proje_Berk_Serdar
             Controls.Add(label4);
             Controls.Add(label3);
             Controls.Add(label2);
-            Controls.Add(pictureBox1);
             Controls.Add(pictureBox6);
+            Controls.Add(pictureBox1);
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load;
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -407,8 +363,6 @@ namespace Proje_Berk_Serdar
         }
 
         #endregion
-
-        private PictureBox pictureBox1;
         private Label label2;
         private Label label3;
         private Label label4;
@@ -426,12 +380,11 @@ namespace Proje_Berk_Serdar
         private Label label14;
         private Label label15;
         private Label label16;
-        private PictureBox pictureBox2;
-        private PictureBox pictureBox3;
-        private PictureBox pictureBox4;
         private PictureBox pictureBox6;
         private PictureBox pictureBox7;
         private PictureBox pictureBox8;
         private Button button3;
+        private PictureBox pictureBox1;
+        private PictureBox pictureBox2;
     }
 }

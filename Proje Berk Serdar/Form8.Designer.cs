@@ -64,21 +64,21 @@
             // 
             // textBox2
             // 
-            textBox2.Location = new Point(233, 205);
+            textBox2.Location = new Point(233, 187);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(100, 23);
             textBox2.TabIndex = 1;
             // 
             // textBox3
             // 
-            textBox3.Location = new Point(361, 205);
+            textBox3.Location = new Point(352, 186);
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(100, 23);
             textBox3.TabIndex = 2;
             // 
             // textBox4
             // 
-            textBox4.Location = new Point(505, 205);
+            textBox4.Location = new Point(470, 186);
             textBox4.Name = "textBox4";
             textBox4.Size = new Size(100, 23);
             textBox4.TabIndex = 3;
@@ -87,7 +87,7 @@
             // 
             button1.BackColor = Color.FromArgb(49, 77, 121);
             button1.ForeColor = Color.Snow;
-            button1.Location = new Point(373, 127);
+            button1.Location = new Point(579, 125);
             button1.Name = "button1";
             button1.Size = new Size(75, 23);
             button1.TabIndex = 4;
@@ -99,7 +99,7 @@
             // 
             button2.BackColor = Color.FromArgb(49, 77, 121);
             button2.ForeColor = Color.Snow;
-            button2.Location = new Point(639, 204);
+            button2.Location = new Point(579, 186);
             button2.Name = "button2";
             button2.Size = new Size(75, 23);
             button2.TabIndex = 5;
@@ -121,7 +121,7 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            label2.Location = new Point(232, 186);
+            label2.Location = new Point(232, 169);
             label2.Name = "label2";
             label2.Size = new Size(114, 15);
             label2.TabIndex = 7;
@@ -132,7 +132,7 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            label3.Location = new Point(361, 186);
+            label3.Location = new Point(352, 169);
             label3.Name = "label3";
             label3.Size = new Size(87, 15);
             label3.TabIndex = 8;
@@ -143,7 +143,7 @@
             // 
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
-            label4.Location = new Point(505, 186);
+            label4.Location = new Point(470, 169);
             label4.Name = "label4";
             label4.Size = new Size(81, 15);
             label4.TabIndex = 9;
@@ -152,7 +152,7 @@
             // comboBox1
             // 
             comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(505, 127);
+            comboBox1.Location = new Point(352, 126);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(121, 23);
             comboBox1.TabIndex = 10;
@@ -161,9 +161,9 @@
             // pictureBox1
             // 
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(-5, 46);
+            pictureBox1.Location = new Point(-3, -2);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(219, 292);
+            pictureBox1.Size = new Size(242, 324);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 11;
             pictureBox1.TabStop = false;
@@ -244,7 +244,6 @@
             Controls.Add(dataGridView3);
             Controls.Add(dataGridView2);
             Controls.Add(dataGridView1);
-            Controls.Add(pictureBox1);
             Controls.Add(comboBox1);
             Controls.Add(label4);
             Controls.Add(label3);
@@ -256,6 +255,7 @@
             Controls.Add(textBox3);
             Controls.Add(textBox2);
             Controls.Add(textBox1);
+            Controls.Add(pictureBox1);
             Name = "Form8";
             Text = "Form2";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();

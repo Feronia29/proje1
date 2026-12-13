@@ -150,6 +150,7 @@
             // 
             radioButton1.AutoSize = true;
             radioButton1.BackColor = Color.Transparent;
+            radioButton1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             radioButton1.Location = new Point(64, 361);
             radioButton1.Name = "radioButton1";
             radioButton1.Size = new Size(58, 19);
@@ -162,6 +163,7 @@
             // 
             radioButton2.AutoSize = true;
             radioButton2.BackColor = Color.Transparent;
+            radioButton2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             radioButton2.Location = new Point(64, 386);
             radioButton2.Name = "radioButton2";
             radioButton2.Size = new Size(58, 19);
@@ -174,6 +176,7 @@
             // 
             radioButton3.AutoSize = true;
             radioButton3.BackColor = Color.Transparent;
+            radioButton3.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             radioButton3.Location = new Point(64, 411);
             radioButton3.Name = "radioButton3";
             radioButton3.Size = new Size(44, 19);
