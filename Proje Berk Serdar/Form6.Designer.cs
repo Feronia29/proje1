@@ -137,9 +137,9 @@
             label3.AutoSize = true;
             label3.Location = new Point(358, 183);
             label3.Name = "label3";
-            label3.Size = new Size(34, 15);
+            label3.Size = new Size(28, 15);
             label3.TabIndex = 31;
-            label3.Text = "Türe:";
+            label3.Text = "Tür:";
             // 
             // textBox2
             // 
