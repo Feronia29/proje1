@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Microsoft.Data.SqlClient;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -16,9 +17,27 @@ namespace Proje_Berk_Serdar
         {
             InitializeComponent();
         }
+        public class Baglanti
+        {
+            public static SqlConnection baglanti = new SqlConnection(
+                @"Data Source=localhost\SQLEXPRESS;
+            Initial Catalog=KlinikVeri1;
+            Integrated Security=True;
+            TrustServerCertificate=True;");
+        }
+        SqlCommand komut = new SqlCommand("SELECT COUNT(*) FROM hasta WHERE HastaTc = @tc AND HastaPin = @pin", Baglanti.baglanti);
 
         private void button1_Click(object sender, EventArgs e)
         {
+            komut.Parameters.AddWithValue("@tc", textBox1.Text);
+            komut.Parameters.AddWithValue("@pin", textBox2.Text);
+
+            Baglanti.baglanti.Open();
+
+            int sonuc = Convert.ToInt32(komut.ExecuteScalar());
+
+            Baglanti.baglanti.Close();
+
             long x;
             if (long.TryParse(textBox1.Text, out x))
             {
@@ -30,18 +49,18 @@ namespace Proje_Berk_Serdar
                 {
                     label1.Text = "T.C kimlik numarası 11 haneden az olamaz!";
                 }
-                else if (Convert.ToInt64(textBox1.Text) == Form3.tcno && textBox2.Text == Form3.pin)
+                else if (sonuc>0)
                 {
-                    if (MessageBox.Show("Giriş Yaptiniz!") == DialogResult.OK)
+                    if (MessageBox.Show("Giriş Yaptiniz!","Başarılı!", MessageBoxButtons.OK, MessageBoxIcon.Information) == DialogResult.OK)
                     {
                         Form5 form = new Form5();
                         form.Show();
                         this.Hide();
                     }
                 }
-                else if (textBox2.Text != Form3.pin)
+                else if (sonuc<=0)
                 {
-                    label1.Text = "Lütfen şifrenizi doğru giriniz!";
+                    label1.Text = "Lütfen tc veya şifrenizi doğru giriniz!";
                 }
             }
             else

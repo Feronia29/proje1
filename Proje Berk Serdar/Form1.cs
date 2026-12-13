@@ -2,25 +2,35 @@ using System.Drawing.Drawing2D;
 using Microsoft.Data.SqlClient;
 
 
+
 namespace Proje_Berk_Serdar
 {
+    
     public partial class Form1 : Form
     {
+
         public Form1()
         {
+
+
             InitializeComponent();
 
-                   SqlConnection baglanti = new SqlConnection(
-                    @"Data Source=localhost\SQLEXPRESS;
-                    Initial Catalog=KlinikVeri1;
-                    Integrated Security=True;
-                    TrustServerCertificate=True;");
-                   SqlCommand a = new SqlCommand (" Select * from bilgiler", baglanti);
-                   SqlDataReader oku=a.ExecuteReader ();
+            Baglanti.baglanti.Open();
+            SqlCommand a = new SqlCommand (" Select * from hasta", Baglanti.baglanti);
+            SqlDataReader oku=a.ExecuteReader ();
             while (oku.Read()) {}
             oku.Close();
-            baglanti.Close();
+            Baglanti.baglanti.Close();
         }
+        public class Baglanti
+        {
+            public static SqlConnection baglanti = new SqlConnection(
+                @"Data Source=localhost\SQLEXPRESS;
+            Initial Catalog=KlinikVeri1;
+            Integrated Security=True;
+            TrustServerCertificate=True;");
+        }
+
 
         private void label1_Click(object sender, EventArgs e)
         {

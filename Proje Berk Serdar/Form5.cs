@@ -36,16 +36,11 @@ namespace Proje_Berk_Serdar
             comboBox1.Items.Add(Form6.isim);
         }
 
-        private void button2_Click(object sender, EventArgs e)
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
             dataGridView1.Visible = true;
             dataGridView2.Visible = true;
             dataGridView3.Visible = true;
-        }
-
-        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
-        {
-
         }
     }
 }

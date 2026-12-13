@@ -12,6 +12,11 @@
   <ItemGroup>
     <EmbeddedResource Remove="DENEME1.resx" />
   </ItemGroup>
+	<ItemGroup>
+		<EmbeddedResource Update="Form1.resx">
+			<LogicalName>Proje_Berk_Serdar.Form1.resources</LogicalName>
+		</EmbeddedResource>
+	</ItemGroup>	
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />

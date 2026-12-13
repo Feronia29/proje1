@@ -34,7 +34,6 @@
             pictureBox3 = new PictureBox();
             button1 = new Button();
             comboBox1 = new ComboBox();
-            button2 = new Button();
             pictureBox4 = new PictureBox();
             pictureBox5 = new PictureBox();
             pictureBox6 = new PictureBox();
@@ -114,20 +113,6 @@
             comboBox1.Size = new Size(159, 23);
             comboBox1.TabIndex = 27;
             comboBox1.SelectedIndexChanged += comboBox1_SelectedIndexChanged;
-            // 
-            // button2
-            // 
-            button2.BackColor = Color.FromArgb(49, 77, 121);
-            button2.Cursor = Cursors.Hand;
-            button2.Font = new Font("Segoe UI", 11.25F);
-            button2.ForeColor = Color.Snow;
-            button2.Location = new Point(306, 94);
-            button2.Name = "button2";
-            button2.Size = new Size(116, 48);
-            button2.TabIndex = 28;
-            button2.Text = "Kontrol";
-            button2.UseVisualStyleBackColor = false;
-            button2.Click += button2_Click;
             // 
             // pictureBox4
             // 
@@ -244,7 +229,6 @@
             Controls.Add(dataGridView1);
             Controls.Add(pictureBox6);
             Controls.Add(pictureBox5);
-            Controls.Add(button2);
             Controls.Add(comboBox1);
             Controls.Add(button1);
             Controls.Add(pictureBox3);
@@ -275,7 +259,6 @@
         private PictureBox pictureBox3;
         private Button button1;
         private ComboBox comboBox1;
-        private Button button2;
         private PictureBox pictureBox4;
         private PictureBox pictureBox5;
         private PictureBox pictureBox6;
