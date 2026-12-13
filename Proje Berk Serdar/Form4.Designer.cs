@@ -65,18 +65,20 @@
             // label2
             // 
             label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             label2.Location = new Point(375, 136);
             label2.Name = "label2";
-            label2.Size = new Size(69, 15);
+            label2.Size = new Size(71, 15);
             label2.TabIndex = 18;
             label2.Text = "Şifre Giriniz:";
             // 
             // label1
             // 
             label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             label1.Location = new Point(375, 88);
             label1.Name = "label1";
-            label1.Size = new Size(83, 15);
+            label1.Size = new Size(81, 15);
             label1.TabIndex = 17;
             label1.Text = "T.C Kimlik No:";
             // 
@@ -98,11 +100,11 @@
             // button1
             // 
             button1.BackColor = Color.FromArgb(49, 77, 121);
-            button1.Font = new Font("Modern No. 20", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            button1.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             button1.ForeColor = Color.Snow;
-            button1.Location = new Point(381, 193);
+            button1.Location = new Point(426, 193);
             button1.Name = "button1";
-            button1.Size = new Size(196, 69);
+            button1.Size = new Size(111, 51);
             button1.TabIndex = 13;
             button1.Text = "Giriş Yap";
             button1.UseVisualStyleBackColor = false;

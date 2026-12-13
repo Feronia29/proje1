@@ -110,15 +110,17 @@
             // label1
             // 
             label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             label1.Location = new Point(233, 108);
             label1.Name = "label1";
-            label1.Size = new Size(79, 15);
+            label1.Size = new Size(78, 15);
             label1.TabIndex = 6;
             label1.Text = "Sahip T.C No:";
             // 
             // label2
             // 
             label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             label2.Location = new Point(232, 186);
             label2.Name = "label2";
             label2.Size = new Size(114, 15);
@@ -129,6 +131,7 @@
             // label3
             // 
             label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             label3.Location = new Point(361, 186);
             label3.Name = "label3";
             label3.Size = new Size(87, 15);
@@ -139,6 +142,7 @@
             // label4
             // 
             label4.AutoSize = true;
+            label4.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             label4.Location = new Point(505, 186);
             label4.Name = "label4";
             label4.Size = new Size(81, 15);

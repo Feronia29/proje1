@@ -49,7 +49,8 @@
             // radioButton1
             // 
             radioButton1.AutoSize = true;
-            radioButton1.Location = new Point(370, 237);
+            radioButton1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
+            radioButton1.Location = new Point(371, 237);
             radioButton1.Name = "radioButton1";
             radioButton1.Size = new Size(53, 19);
             radioButton1.TabIndex = 0;
@@ -60,11 +61,11 @@
             // button1
             // 
             button1.BackColor = Color.FromArgb(49, 77, 121);
-            button1.Font = new Font("Modern No. 20", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            button1.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             button1.ForeColor = Color.White;
-            button1.Location = new Point(371, 298);
+            button1.Location = new Point(414, 278);
             button1.Name = "button1";
-            button1.Size = new Size(196, 69);
+            button1.Size = new Size(126, 47);
             button1.TabIndex = 1;
             button1.Text = "Kayıt Ol";
             button1.UseVisualStyleBackColor = false;
@@ -95,24 +96,27 @@
             // label1
             // 
             label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             label1.Location = new Point(370, 80);
             label1.Name = "label1";
-            label1.Size = new Size(83, 15);
+            label1.Size = new Size(81, 15);
             label1.TabIndex = 5;
             label1.Text = "T.C Kimlik No:";
             // 
             // label2
             // 
             label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             label2.Location = new Point(370, 128);
             label2.Name = "label2";
-            label2.Size = new Size(75, 15);
+            label2.Size = new Size(76, 15);
             label2.TabIndex = 6;
             label2.Text = "Şifre Oluştur:";
             // 
             // label3
             // 
             label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             label3.Location = new Point(370, 175);
             label3.Name = "label3";
             label3.Size = new Size(68, 15);
@@ -132,6 +136,7 @@
             // radioButton2
             // 
             radioButton2.AutoSize = true;
+            radioButton2.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             radioButton2.Location = new Point(430, 237);
             radioButton2.Name = "radioButton2";
             radioButton2.Size = new Size(55, 19);
@@ -143,9 +148,10 @@
             // label4
             // 
             label4.AutoSize = true;
+            label4.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold);
             label4.Location = new Point(371, 219);
             label4.Name = "label4";
-            label4.Size = new Size(52, 15);
+            label4.Size = new Size(51, 15);
             label4.TabIndex = 10;
             label4.Text = "Cinsiyet:";
             label4.TextAlign = ContentAlignment.TopCenter;

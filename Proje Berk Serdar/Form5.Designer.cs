@@ -94,7 +94,7 @@
             // 
             button1.BackColor = Color.FromArgb(49, 77, 121);
             button1.Cursor = Cursors.Hand;
-            button1.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 162);
+            button1.Font = new Font("Segoe UI", 11.25F);
             button1.ForeColor = Color.Snow;
             button1.Location = new Point(306, 148);
             button1.Name = "button1";
@@ -118,10 +118,11 @@
             // 
             button2.BackColor = Color.FromArgb(49, 77, 121);
             button2.Cursor = Cursors.Hand;
+            button2.Font = new Font("Segoe UI", 11.25F);
             button2.ForeColor = Color.Snow;
-            button2.Location = new Point(306, 108);
+            button2.Location = new Point(306, 94);
             button2.Name = "button2";
-            button2.Size = new Size(116, 34);
+            button2.Size = new Size(116, 48);
             button2.TabIndex = 28;
             button2.Text = "Kontrol";
             button2.UseVisualStyleBackColor = false;

@@ -51,7 +51,6 @@ namespace Proje_Berk_Serdar
             pictureBox2 = new PictureBox();
             pictureBox3 = new PictureBox();
             pictureBox4 = new PictureBox();
-            pictureBox5 = new PictureBox();
             pictureBox6 = new PictureBox();
             pictureBox7 = new PictureBox();
             pictureBox8 = new PictureBox();
@@ -60,7 +59,6 @@ namespace Proje_Berk_Serdar
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
@@ -68,8 +66,9 @@ namespace Proje_Berk_Serdar
             // 
             // pictureBox1
             // 
+            pictureBox1.BackColor = Color.Transparent;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(-17, -107);
+            pictureBox1.Location = new Point(-22, -55);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(284, 430);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
@@ -225,11 +224,11 @@ namespace Proje_Berk_Serdar
             // button1
             // 
             button1.BackColor = Color.FromArgb(49, 77, 121);
-            button1.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold);
+            button1.Font = new Font("Segoe UI", 11.25F);
             button1.ForeColor = SystemColors.ButtonHighlight;
             button1.Location = new Point(412, 265);
             button1.Name = "button1";
-            button1.Size = new Size(133, 40);
+            button1.Size = new Size(110, 40);
             button1.TabIndex = 17;
             button1.Text = "Hasta Giriş";
             button1.UseVisualStyleBackColor = false;
@@ -238,11 +237,11 @@ namespace Proje_Berk_Serdar
             // button2
             // 
             button2.BackColor = Color.FromArgb(49, 77, 121);
-            button2.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold);
+            button2.Font = new Font("Segoe UI", 11.25F);
             button2.ForeColor = SystemColors.ButtonHighlight;
             button2.Location = new Point(569, 265);
             button2.Name = "button2";
-            button2.Size = new Size(133, 40);
+            button2.Size = new Size(114, 40);
             button2.TabIndex = 18;
             button2.Text = "Kayıt Ol";
             button2.UseVisualStyleBackColor = false;
@@ -314,16 +313,6 @@ namespace Proje_Berk_Serdar
             pictureBox4.TabIndex = 24;
             pictureBox4.TabStop = false;
             // 
-            // pictureBox5
-            // 
-            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
-            pictureBox5.Location = new Point(268, 33);
-            pictureBox5.Name = "pictureBox5";
-            pictureBox5.Size = new Size(564, 207);
-            pictureBox5.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox5.TabIndex = 25;
-            pictureBox5.TabStop = false;
-            // 
             // pictureBox6
             // 
             pictureBox6.BackColor = Color.CadetBlue;
@@ -356,7 +345,7 @@ namespace Proje_Berk_Serdar
             button3.BackColor = Color.FromArgb(49, 77, 121);
             button3.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 162);
             button3.ForeColor = SystemColors.ControlLightLight;
-            button3.Location = new Point(838, 0);
+            button3.Location = new Point(838, 3);
             button3.Name = "button3";
             button3.Size = new Size(94, 35);
             button3.TabIndex = 29;
@@ -369,6 +358,8 @@ namespace Proje_Berk_Serdar
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.PowderBlue;
+            BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
+            BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(931, 580);
             Controls.Add(button3);
             Controls.Add(pictureBox8);
@@ -394,7 +385,6 @@ namespace Proje_Berk_Serdar
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(pictureBox1);
-            Controls.Add(pictureBox5);
             Controls.Add(pictureBox6);
             Name = "Form1";
             Text = "Form1";
@@ -403,7 +393,6 @@ namespace Proje_Berk_Serdar
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox7).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).EndInit();
@@ -440,7 +429,6 @@ namespace Proje_Berk_Serdar
         private PictureBox pictureBox2;
         private PictureBox pictureBox3;
         private PictureBox pictureBox4;
-        private PictureBox pictureBox5;
         private PictureBox pictureBox6;
         private PictureBox pictureBox7;
         private PictureBox pictureBox8;
