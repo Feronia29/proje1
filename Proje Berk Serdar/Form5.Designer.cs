@@ -87,7 +87,7 @@
             pictureBox3.Location = new Point(518, 62);
             pictureBox3.Name = "pictureBox3";
             pictureBox3.Size = new Size(232, 192);
-            pictureBox3.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox3.TabIndex = 25;
             pictureBox3.TabStop = false;
             // 
