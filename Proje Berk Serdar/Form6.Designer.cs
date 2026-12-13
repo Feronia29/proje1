@@ -58,7 +58,7 @@
             // 
             pictureBox1.BackColor = Color.Transparent;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(-36, -3);
+            pictureBox1.Location = new Point(1, -3);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(328, 344);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
@@ -71,9 +71,9 @@
             button1.Cursor = Cursors.Hand;
             button1.Font = new Font("Segoe UI", 11.25F);
             button1.ForeColor = Color.Snow;
-            button1.Location = new Point(640, 201);
+            button1.Location = new Point(676, 331);
             button1.Name = "button1";
-            button1.Size = new Size(102, 49);
+            button1.Size = new Size(102, 58);
             button1.TabIndex = 24;
             button1.Text = "Fotoğraf Seç";
             button1.UseVisualStyleBackColor = false;
@@ -82,26 +82,27 @@
             // pictureBox2
             // 
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(600, 185);
+            pictureBox2.Location = new Point(612, 263);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(177, 13);
+            pictureBox2.Size = new Size(222, 13);
             pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox2.TabIndex = 25;
             pictureBox2.TabStop = false;
+            pictureBox2.Click += pictureBox2_Click;
             // 
             // pictureBox3
             // 
             pictureBox3.BackColor = Color.Azure;
-            pictureBox3.Location = new Point(600, 46);
+            pictureBox3.Location = new Point(612, 83);
             pictureBox3.Name = "pictureBox3";
-            pictureBox3.Size = new Size(177, 143);
+            pictureBox3.Size = new Size(222, 183);
             pictureBox3.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox3.TabIndex = 26;
             pictureBox3.TabStop = false;
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(357, 83);
+            textBox1.Location = new Point(357, 110);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(100, 23);
             textBox1.TabIndex = 27;
@@ -111,7 +112,7 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 9F);
-            label1.Location = new Point(357, 65);
+            label1.Location = new Point(357, 83);
             label1.Name = "label1";
             label1.Size = new Size(32, 15);
             label1.TabIndex = 29;
@@ -122,7 +123,7 @@
             label2.AutoSize = true;
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold);
-            label2.Location = new Point(357, 123);
+            label2.Location = new Point(357, 152);
             label2.Name = "label2";
             label2.Size = new Size(31, 17);
             label2.TabIndex = 30;
@@ -133,7 +134,7 @@
             label3.AutoSize = true;
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold);
-            label3.Location = new Point(358, 183);
+            label3.Location = new Point(357, 221);
             label3.Name = "label3";
             label3.Size = new Size(31, 17);
             label3.TabIndex = 31;
@@ -141,7 +142,7 @@
             // 
             // textBox2
             // 
-            textBox2.Location = new Point(357, 141);
+            textBox2.Location = new Point(357, 182);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(100, 23);
             textBox2.TabIndex = 32;
@@ -214,9 +215,9 @@
             button2.BackColor = Color.FromArgb(49, 77, 121);
             button2.Font = new Font("Segoe UI", 11.25F);
             button2.ForeColor = Color.Snow;
-            button2.Location = new Point(640, 256);
+            button2.Location = new Point(358, 331);
             button2.Name = "button2";
-            button2.Size = new Size(102, 49);
+            button2.Size = new Size(102, 58);
             button2.TabIndex = 42;
             button2.Text = "Kaydet";
             button2.UseVisualStyleBackColor = false;
@@ -225,7 +226,7 @@
             // comboBox1
             // 
             comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(357, 201);
+            comboBox1.Location = new Point(357, 243);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(100, 23);
             comboBox1.TabIndex = 43;
@@ -233,7 +234,7 @@
             // comboBox2
             // 
             comboBox2.FormattingEnabled = true;
-            comboBox2.Location = new Point(357, 264);
+            comboBox2.Location = new Point(360, 302);
             comboBox2.Name = "comboBox2";
             comboBox2.Size = new Size(100, 23);
             comboBox2.TabIndex = 44;
@@ -243,7 +244,7 @@
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
             label5.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold);
-            label5.Location = new Point(357, 246);
+            label5.Location = new Point(357, 282);
             label5.Name = "label5";
             label5.Size = new Size(36, 17);
             label5.TabIndex = 45;
@@ -256,7 +257,7 @@
             BackColor = Color.PowderBlue;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(850, 494);
+            ClientSize = new Size(1008, 601);
             Controls.Add(label5);
             Controls.Add(comboBox2);
             Controls.Add(comboBox1);

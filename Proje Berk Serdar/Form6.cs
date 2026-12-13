@@ -105,5 +105,10 @@ namespace Proje_Berk_Serdar
             form5.Show();
             this.Hide();
         }
+
+        private void pictureBox2_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

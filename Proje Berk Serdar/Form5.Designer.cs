@@ -64,13 +64,14 @@
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
             pictureBox1.Location = new Point(-4, -26);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(240, 298);
+            pictureBox1.Size = new Size(321, 351);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 21;
             pictureBox1.TabStop = false;
             // 
             // pictureBox2
             // 
+            pictureBox2.BackColor = Color.Transparent;
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
             pictureBox2.Location = new Point(12, 12);
             pictureBox2.Name = "pictureBox2";
@@ -96,7 +97,7 @@
             button1.Cursor = Cursors.Hand;
             button1.Font = new Font("Segoe UI", 11.25F);
             button1.ForeColor = Color.Snow;
-            button1.Location = new Point(306, 148);
+            button1.Location = new Point(340, 185);
             button1.Name = "button1";
             button1.Size = new Size(116, 48);
             button1.TabIndex = 26;
@@ -108,7 +109,7 @@
             // 
             comboBox1.FormattingEnabled = true;
             comboBox1.Items.AddRange(new object[] { "BONCUK", "EGE", "ALİBO" });
-            comboBox1.Location = new Point(284, 65);
+            comboBox1.Location = new Point(323, 128);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(159, 23);
             comboBox1.TabIndex = 27;
@@ -119,7 +120,7 @@
             pictureBox4.BackColor = Color.White;
             pictureBox4.Location = new Point(-4, 314);
             pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(848, 197);
+            pictureBox4.Size = new Size(1021, 293);
             pictureBox4.TabIndex = 29;
             pictureBox4.TabStop = false;
             // 
@@ -128,7 +129,7 @@
             pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
             pictureBox5.Location = new Point(-4, 314);
             pictureBox5.Name = "pictureBox5";
-            pictureBox5.Size = new Size(848, 11);
+            pictureBox5.Size = new Size(1012, 11);
             pictureBox5.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox5.TabIndex = 30;
             pictureBox5.TabStop = false;
@@ -147,7 +148,7 @@
             dataGridView1.BackgroundColor = Color.White;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Column1 });
-            dataGridView1.Location = new Point(143, 347);
+            dataGridView1.Location = new Point(260, 388);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.Size = new Size(143, 146);
@@ -165,10 +166,10 @@
             dataGridView2.BackgroundColor = Color.White;
             dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView2.Columns.AddRange(new DataGridViewColumn[] { Column2 });
-            dataGridView2.Location = new Point(502, 347);
+            dataGridView2.Location = new Point(557, 388);
             dataGridView2.Name = "dataGridView2";
             dataGridView2.RowHeadersWidth = 51;
-            dataGridView2.Size = new Size(142, 146);
+            dataGridView2.Size = new Size(144, 146);
             dataGridView2.TabIndex = 42;
             // 
             // Column2
@@ -183,7 +184,7 @@
             dataGridView3.BackgroundColor = Color.White;
             dataGridView3.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView3.Columns.AddRange(new DataGridViewColumn[] { Column3 });
-            dataGridView3.Location = new Point(318, 347);
+            dataGridView3.Location = new Point(409, 388);
             dataGridView3.Name = "dataGridView3";
             dataGridView3.RowHeadersWidth = 51;
             dataGridView3.Size = new Size(142, 146);
@@ -199,9 +200,9 @@
             // pictureBox7
             // 
             pictureBox7.Image = (Image)resources.GetObject("pictureBox7.Image");
-            pictureBox7.Location = new Point(832, 325);
+            pictureBox7.Location = new Point(994, 314);
             pictureBox7.Name = "pictureBox7";
-            pictureBox7.Size = new Size(12, 186);
+            pictureBox7.Size = new Size(14, 293);
             pictureBox7.TabIndex = 44;
             pictureBox7.TabStop = false;
             // 
@@ -210,7 +211,7 @@
             pictureBox8.Image = (Image)resources.GetObject("pictureBox8.Image");
             pictureBox8.Location = new Point(-4, 314);
             pictureBox8.Name = "pictureBox8";
-            pictureBox8.Size = new Size(15, 197);
+            pictureBox8.Size = new Size(15, 293);
             pictureBox8.TabIndex = 45;
             pictureBox8.TabStop = false;
             // 
@@ -221,7 +222,7 @@
             BackColor = Color.PowderBlue;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(843, 505);
+            ClientSize = new Size(1008, 601);
             Controls.Add(pictureBox7);
             Controls.Add(pictureBox8);
             Controls.Add(dataGridView3);

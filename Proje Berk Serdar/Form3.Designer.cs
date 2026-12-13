@@ -179,7 +179,7 @@
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
             pictureBox1.Location = new Point(-1, 32);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(366, 338);
+            pictureBox1.Size = new Size(382, 316);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 13;
             pictureBox1.TabStop = false;
@@ -191,7 +191,7 @@
             BackColor = Color.PowderBlue;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(940, 546);
+            ClientSize = new Size(1008, 601);
             Controls.Add(label5);
             Controls.Add(pictureBox2);
             Controls.Add(label4);
