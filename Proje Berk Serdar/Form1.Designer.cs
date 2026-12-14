@@ -302,9 +302,9 @@ namespace Proje_Berk_Serdar
             // 
             pictureBox1.BackColor = Color.Transparent;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(-17, 25);
+            pictureBox1.Location = new Point(-31, 25);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(382, 316);
+            pictureBox1.Size = new Size(443, 316);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 30;
             pictureBox1.TabStop = false;

@@ -25,10 +25,7 @@ namespace Proje_Berk_Serdar
 
         }
 
-        private void button1_Click(object sender, EventArgs e)
-        {
-
-        }
+       
 
         private void button2_Click(object sender, EventArgs e)
         {
@@ -89,10 +86,7 @@ namespace Proje_Berk_Serdar
 
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (Convert.ToInt64(textBox1.Text) == Form3.tcno)
-            {
-                comboBox1.Items.Add(Form6.isim);
-            }
+
         }
     }
 }

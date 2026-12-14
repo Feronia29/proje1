@@ -43,10 +43,10 @@
             dataGridView1 = new DataGridView();
             GeçmişHastalıklar = new DataGridViewTextBoxColumn();
             dataGridView2 = new DataGridView();
+            YaklaşanAşılar = new DataGridViewTextBoxColumn();
             dataGridView3 = new DataGridView();
             GeçmişAşılar = new DataGridViewTextBoxColumn();
             pictureBox2 = new PictureBox();
-            YaklaşanAşılar = new DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridView2).BeginInit();
@@ -190,6 +190,13 @@
             dataGridView2.Size = new Size(142, 145);
             dataGridView2.TabIndex = 13;
             // 
+            // YaklaşanAşılar
+            // 
+            YaklaşanAşılar.HeaderText = "Yaklaşan Aşılar";
+            YaklaşanAşılar.MinimumWidth = 6;
+            YaklaşanAşılar.Name = "YaklaşanAşılar";
+            YaklaşanAşılar.Width = 125;
+            // 
             // dataGridView3
             // 
             dataGridView3.BackgroundColor = Color.White;
@@ -220,13 +227,6 @@
             pictureBox2.TabStop = false;
             pictureBox2.Click += pictureBox2_Click;
             // 
-            // YaklaşanAşılar
-            // 
-            YaklaşanAşılar.HeaderText = "Yaklaşan Aşılar";
-            YaklaşanAşılar.MinimumWidth = 6;
-            YaklaşanAşılar.Name = "YaklaşanAşılar";
-            YaklaşanAşılar.Width = 125;
-            // 
             // Form8
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -251,7 +251,6 @@
             Controls.Add(textBox1);
             Controls.Add(pictureBox1);
             Name = "Form8";
-            Text = "Form2";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ((System.ComponentModel.ISupportInitialize)dataGridView2).EndInit();
