@@ -73,7 +73,7 @@
             // 
             // textBox3
             // 
-            textBox3.Location = new Point(371, 251);
+            textBox3.Location = new Point(369, 251);
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(208, 23);
             textBox3.TabIndex = 4;
