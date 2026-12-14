@@ -25,7 +25,6 @@ namespace Proje_Berk_Serdar
 
         private void button1_Click(object sender, EventArgs e)
         {
-            // TC kontrolü
             if (!long.TryParse(textBox1.Text, out long x))
             {
                 label3.Text = "T.C kimlik numarası sadece rakamlardan oluşmalıdır!";
@@ -38,7 +37,6 @@ namespace Proje_Berk_Serdar
                 return;
             }
 
-            // PIN kontrolü
             if (string.IsNullOrWhiteSpace(textBox2.Text))
             {
                 label3.Text = "Lütfen şifrenizi giriniz!";
