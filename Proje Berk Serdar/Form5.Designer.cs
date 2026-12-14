@@ -118,9 +118,11 @@
             // pictureBox4
             // 
             pictureBox4.BackColor = Color.White;
+            pictureBox4.BackgroundImageLayout = ImageLayout.Zoom;
             pictureBox4.Location = new Point(-4, 314);
             pictureBox4.Name = "pictureBox4";
             pictureBox4.Size = new Size(1021, 293);
+            pictureBox4.SizeMode = PictureBoxSizeMode.CenterImage;
             pictureBox4.TabIndex = 29;
             pictureBox4.TabStop = false;
             // 
@@ -145,13 +147,14 @@
             // 
             // dataGridView1
             // 
+            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView1.BackgroundColor = Color.White;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Column1 });
-            dataGridView1.Location = new Point(260, 388);
+            dataGridView1.Location = new Point(12, 331);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(143, 146);
+            dataGridView1.Size = new Size(321, 258);
             dataGridView1.TabIndex = 41;
             // 
             // Column1
@@ -159,17 +162,17 @@
             Column1.HeaderText = "Geçmiş Hastalıklar";
             Column1.MinimumWidth = 6;
             Column1.Name = "Column1";
-            Column1.Width = 125;
             // 
             // dataGridView2
             // 
+            dataGridView2.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView2.BackgroundColor = Color.White;
             dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView2.Columns.AddRange(new DataGridViewColumn[] { Column2 });
-            dataGridView2.Location = new Point(557, 388);
+            dataGridView2.Location = new Point(673, 331);
             dataGridView2.Name = "dataGridView2";
             dataGridView2.RowHeadersWidth = 51;
-            dataGridView2.Size = new Size(144, 146);
+            dataGridView2.Size = new Size(323, 258);
             dataGridView2.TabIndex = 42;
             // 
             // Column2
@@ -177,17 +180,17 @@
             Column2.HeaderText = "Yaklaşan Aşılar";
             Column2.MinimumWidth = 6;
             Column2.Name = "Column2";
-            Column2.Width = 125;
             // 
             // dataGridView3
             // 
+            dataGridView3.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView3.BackgroundColor = Color.White;
             dataGridView3.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView3.Columns.AddRange(new DataGridViewColumn[] { Column3 });
-            dataGridView3.Location = new Point(409, 388);
+            dataGridView3.Location = new Point(340, 331);
             dataGridView3.Name = "dataGridView3";
             dataGridView3.RowHeadersWidth = 51;
-            dataGridView3.Size = new Size(142, 146);
+            dataGridView3.Size = new Size(327, 258);
             dataGridView3.TabIndex = 43;
             // 
             // Column3
@@ -195,7 +198,6 @@
             Column3.HeaderText = "Geçmiş  Aşılar";
             Column3.MinimumWidth = 6;
             Column3.Name = "Column3";
-            Column3.Width = 125;
             // 
             // pictureBox7
             // 
