@@ -70,7 +70,7 @@
             button1.Cursor = Cursors.Hand;
             button1.Font = new Font("Segoe UI", 11.25F);
             button1.ForeColor = Color.Snow;
-            button1.Location = new Point(577, 238);
+            button1.Location = new Point(649, 238);
             button1.Name = "button1";
             button1.Size = new Size(102, 49);
             button1.TabIndex = 24;
@@ -81,7 +81,7 @@
             // pictureBox2
             // 
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(502, 219);
+            pictureBox2.Location = new Point(574, 219);
             pictureBox2.Name = "pictureBox2";
             pictureBox2.Size = new Size(232, 13);
             pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
@@ -91,7 +91,7 @@
             // pictureBox3
             // 
             pictureBox3.BackColor = Color.Azure;
-            pictureBox3.Location = new Point(502, 32);
+            pictureBox3.Location = new Point(574, 32);
             pictureBox3.Name = "pictureBox3";
             pictureBox3.Size = new Size(232, 192);
             pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
@@ -175,7 +175,7 @@
             button2.BackColor = Color.FromArgb(49, 77, 121);
             button2.Font = new Font("Segoe UI", 11.25F);
             button2.ForeColor = Color.Snow;
-            button2.Location = new Point(577, 303);
+            button2.Location = new Point(649, 303);
             button2.Name = "button2";
             button2.Size = new Size(102, 49);
             button2.TabIndex = 42;
@@ -243,7 +243,7 @@
             BackColor = Color.PowderBlue;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(850, 494);
+            ClientSize = new Size(1008, 601);
             Controls.Add(radioButton2);
             Controls.Add(radioButton1);
             Controls.Add(label5);
