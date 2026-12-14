@@ -266,6 +266,7 @@ namespace Proje_Berk_Serdar
             pictureBox6.Size = new Size(1047, 228);
             pictureBox6.TabIndex = 26;
             pictureBox6.TabStop = false;
+            pictureBox6.Click += pictureBox6_Click;
             // 
             // pictureBox7
             // 
@@ -388,11 +389,7 @@ namespace Proje_Berk_Serdar
             PerformLayout();
         }
 
-        private void Form1_Load(object sender, EventArgs e)
-        {
-          
-          
-        }
+
 
         #endregion
         private Label label2;

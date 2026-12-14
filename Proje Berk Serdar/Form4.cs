@@ -46,11 +46,11 @@ namespace Proje_Berk_Serdar
             {
                 if (textBox1.Text.Length > 11)
                 {
-                    label1.Text = "T.C kimlik numarası 11 haneden fazla olamaz!";
+                    label3.Text = "T.C kimlik numarası 11 haneden fazla olamaz!";
                 }
                 else if (textBox1.Text.Length < 11)
                 {
-                    label1.Text = "T.C kimlik numarası 11 haneden az olamaz!";
+                    label3.Text = "T.C kimlik numarası 11 haneden az olamaz!";
                 }
                 else if (sonuc>0)
                 {
@@ -63,12 +63,12 @@ namespace Proje_Berk_Serdar
                 }
                 else if (sonuc<=0)
                 {
-                    label1.Text = "Lütfen tc veya şifrenizi doğru giriniz!";
+                    label3.Text = "Lütfen tc veya şifrenizi doğru giriniz!";
                 }
             }
             else
             {
-                label1.Text = "T.C kimlik numarasında harf olamaz!";
+                label3.Text = "T.C kimlik numarasında harf olamaz!";
             }
         }
 

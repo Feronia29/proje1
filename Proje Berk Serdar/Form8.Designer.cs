@@ -41,17 +41,20 @@
             comboBox1 = new ComboBox();
             pictureBox1 = new PictureBox();
             dataGridView1 = new DataGridView();
-            GeçmişHastalıklar = new DataGridViewTextBoxColumn();
-            dataGridView2 = new DataGridView();
-            YaklaşanAşılar = new DataGridViewTextBoxColumn();
-            dataGridView3 = new DataGridView();
-            GeçmişAşılar = new DataGridViewTextBoxColumn();
             pictureBox2 = new PictureBox();
+            pictureBox5 = new PictureBox();
+            pictureBox8 = new PictureBox();
+            pictureBox3 = new PictureBox();
+            pictureBox4 = new PictureBox();
+            pictureBox6 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView2).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
             SuspendLayout();
             // 
             // textBox1
@@ -60,6 +63,7 @@
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(100, 23);
             textBox1.TabIndex = 0;
+            textBox1.TextChanged += textBox1_TextChanged;
             // 
             // textBox2
             // 
@@ -139,6 +143,7 @@
             label4.Size = new Size(81, 15);
             label4.TabIndex = 9;
             label4.Text = "Geçmiş Aşılar:";
+            label4.Click += label4_Click;
             // 
             // comboBox1
             // 
@@ -162,58 +167,15 @@
             // 
             // dataGridView1
             // 
+            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView1.BackgroundColor = Color.White;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { GeçmişHastalıklar });
-            dataGridView1.Location = new Point(204, 311);
+            dataGridView1.Location = new Point(10, 343);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(142, 145);
+            dataGridView1.Size = new Size(993, 258);
             dataGridView1.TabIndex = 12;
             dataGridView1.CellContentClick += dataGridView1_CellContentClick;
-            // 
-            // GeçmişHastalıklar
-            // 
-            GeçmişHastalıklar.HeaderText = "Geçmiş Hastalıklar";
-            GeçmişHastalıklar.MinimumWidth = 6;
-            GeçmişHastalıklar.Name = "GeçmişHastalıklar";
-            GeçmişHastalıklar.Width = 125;
-            // 
-            // dataGridView2
-            // 
-            dataGridView2.BackgroundColor = Color.White;
-            dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView2.Columns.AddRange(new DataGridViewColumn[] { YaklaşanAşılar });
-            dataGridView2.Location = new Point(409, 311);
-            dataGridView2.Name = "dataGridView2";
-            dataGridView2.RowHeadersWidth = 51;
-            dataGridView2.Size = new Size(142, 145);
-            dataGridView2.TabIndex = 13;
-            // 
-            // YaklaşanAşılar
-            // 
-            YaklaşanAşılar.HeaderText = "Yaklaşan Aşılar";
-            YaklaşanAşılar.MinimumWidth = 6;
-            YaklaşanAşılar.Name = "YaklaşanAşılar";
-            YaklaşanAşılar.Width = 125;
-            // 
-            // dataGridView3
-            // 
-            dataGridView3.BackgroundColor = Color.White;
-            dataGridView3.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView3.Columns.AddRange(new DataGridViewColumn[] { GeçmişAşılar });
-            dataGridView3.Location = new Point(619, 311);
-            dataGridView3.Name = "dataGridView3";
-            dataGridView3.RowHeadersWidth = 51;
-            dataGridView3.Size = new Size(142, 145);
-            dataGridView3.TabIndex = 14;
-            // 
-            // GeçmişAşılar
-            // 
-            GeçmişAşılar.HeaderText = "Geçmiş  Aşılar";
-            GeçmişAşılar.MinimumWidth = 6;
-            GeçmişAşılar.Name = "GeçmişAşılar";
-            GeçmişAşılar.Width = 125;
             // 
             // pictureBox2
             // 
@@ -227,6 +189,52 @@
             pictureBox2.TabStop = false;
             pictureBox2.Click += pictureBox2_Click;
             // 
+            // pictureBox5
+            // 
+            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
+            pictureBox5.Location = new Point(-7, 332);
+            pictureBox5.Name = "pictureBox5";
+            pictureBox5.Size = new Size(1012, 14);
+            pictureBox5.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox5.TabIndex = 31;
+            pictureBox5.TabStop = false;
+            // 
+            // pictureBox8
+            // 
+            pictureBox8.Image = (Image)resources.GetObject("pictureBox8.Image");
+            pictureBox8.Location = new Point(-7, 332);
+            pictureBox8.Name = "pictureBox8";
+            pictureBox8.Size = new Size(20, 293);
+            pictureBox8.TabIndex = 46;
+            pictureBox8.TabStop = false;
+            // 
+            // pictureBox3
+            // 
+            pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
+            pictureBox3.Location = new Point(331, 332);
+            pictureBox3.Name = "pictureBox3";
+            pictureBox3.Size = new Size(15, 293);
+            pictureBox3.TabIndex = 47;
+            pictureBox3.TabStop = false;
+            // 
+            // pictureBox4
+            // 
+            pictureBox4.Image = (Image)resources.GetObject("pictureBox4.Image");
+            pictureBox4.Location = new Point(671, 332);
+            pictureBox4.Name = "pictureBox4";
+            pictureBox4.Size = new Size(15, 280);
+            pictureBox4.TabIndex = 48;
+            pictureBox4.TabStop = false;
+            // 
+            // pictureBox6
+            // 
+            pictureBox6.Image = (Image)resources.GetObject("pictureBox6.Image");
+            pictureBox6.Location = new Point(1001, 332);
+            pictureBox6.Name = "pictureBox6";
+            pictureBox6.Size = new Size(15, 280);
+            pictureBox6.TabIndex = 49;
+            pictureBox6.TabStop = false;
+            // 
             // Form8
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -234,10 +242,13 @@
             BackColor = Color.PowderBlue;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(1008, 601);
+            ClientSize = new Size(1015, 601);
+            Controls.Add(pictureBox6);
+            Controls.Add(pictureBox4);
+            Controls.Add(pictureBox3);
+            Controls.Add(pictureBox8);
+            Controls.Add(pictureBox5);
             Controls.Add(pictureBox2);
-            Controls.Add(dataGridView3);
-            Controls.Add(dataGridView2);
             Controls.Add(dataGridView1);
             Controls.Add(comboBox1);
             Controls.Add(label4);
@@ -251,11 +262,16 @@
             Controls.Add(textBox1);
             Controls.Add(pictureBox1);
             Name = "Form8";
+            Text = "Form2";
+            Load += Form8_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView2).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView3).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox8).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -274,11 +290,11 @@
         private ComboBox comboBox1;
         private PictureBox pictureBox1;
         private DataGridView dataGridView1;
-        private DataGridView dataGridView2;
-        private DataGridView dataGridView3;
         private PictureBox pictureBox2;
-        private DataGridViewTextBoxColumn GeçmişHastalıklar;
-        private DataGridViewTextBoxColumn GeçmişAşılar;
-        private DataGridViewTextBoxColumn YaklaşanAşılar;
+        private PictureBox pictureBox5;
+        private PictureBox pictureBox8;
+        private PictureBox pictureBox3;
+        private PictureBox pictureBox4;
+        private PictureBox pictureBox6;
     }
 }

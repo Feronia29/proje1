@@ -5,7 +5,7 @@ using Microsoft.Data.SqlClient;
 
 namespace Proje_Berk_Serdar
 {
-    
+
     public partial class Form1 : Form
     {
 
@@ -16,9 +16,9 @@ namespace Proje_Berk_Serdar
             InitializeComponent();
 
             Baglanti.baglanti.Open();
-            SqlCommand a = new SqlCommand (" Select * from hasta", Baglanti.baglanti);
-            SqlDataReader oku=a.ExecuteReader ();
-            while (oku.Read()) {}
+            SqlCommand a = new SqlCommand(" Select * from hasta", Baglanti.baglanti);
+            SqlDataReader oku = a.ExecuteReader();
+            while (oku.Read()) { }
             oku.Close();
             Baglanti.baglanti.Close();
         }
@@ -67,5 +67,16 @@ namespace Proje_Berk_Serdar
             form.Show();
             this.Hide();
         }
+
+        private void pictureBox6_Click(object sender, EventArgs e)
+        {
+
+        }
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+
+        }
+
     }
 }

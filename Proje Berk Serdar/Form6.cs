@@ -78,7 +78,7 @@ namespace Proje_Berk_Serdar
                 label4.Text = "Lütfen cinsiyet seçiniz!";
                 return;
             }
-            else if (comboBox1.Text==""&& comboBox2.Text == "")
+            else if (comboBox1.Text == "" || comboBox2.Text == "")
             {
                 label4.Text = "Lütfen cins ve tür seçeneğini boş bırakmayınız!";
                 return;
@@ -90,13 +90,13 @@ namespace Proje_Berk_Serdar
             }
 
 
-            MessageBox.Show("Kaydınız Yapıldı!");
+            MessageBox.Show("Giriş Yaptiniz!", "Başarılı!", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
             label4.Text = "";
             isim = textBox1.Text;
             yas = Convert.ToInt64(textBox2.Text);
-            cins = comboBox1.SelectedText;
-            tur = comboBox2.SelectedText;
+            cins = comboBox1.SelectedItem.ToString();
+            tur = comboBox2.SelectedItem.ToString();
             byte[] fotograf = File.ReadAllBytes(dosyayolu);
 
 
@@ -121,10 +121,10 @@ namespace Proje_Berk_Serdar
             Baglanti.baglanti.Close();
             textBox1.Clear();
             textBox2.Clear();
-            comboBox1.Items.Clear();
-            comboBox2.Items.Clear();
+            comboBox1.Text = "";
+            comboBox2.Text = "";
             label4.Text = "";
-            pictureBox2.Image = null;
+            pictureBox3.Image = null;
 
         }
 
