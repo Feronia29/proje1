@@ -108,7 +108,6 @@
             // comboBox1
             // 
             comboBox1.FormattingEnabled = true;
-            comboBox1.Items.AddRange(new object[] { "BONCUK", "EGE", "ALİBO" });
             comboBox1.Location = new Point(323, 128);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(159, 23);
@@ -154,7 +153,7 @@
             dataGridView1.Location = new Point(12, 331);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(321, 258);
+            dataGridView1.Size = new Size(321, 265);
             dataGridView1.TabIndex = 41;
             // 
             // Column1
@@ -172,7 +171,7 @@
             dataGridView2.Location = new Point(673, 331);
             dataGridView2.Name = "dataGridView2";
             dataGridView2.RowHeadersWidth = 51;
-            dataGridView2.Size = new Size(323, 258);
+            dataGridView2.Size = new Size(323, 265);
             dataGridView2.TabIndex = 42;
             // 
             // Column2
@@ -190,7 +189,7 @@
             dataGridView3.Location = new Point(340, 331);
             dataGridView3.Name = "dataGridView3";
             dataGridView3.RowHeadersWidth = 51;
-            dataGridView3.Size = new Size(327, 258);
+            dataGridView3.Size = new Size(327, 265);
             dataGridView3.TabIndex = 43;
             // 
             // Column3
