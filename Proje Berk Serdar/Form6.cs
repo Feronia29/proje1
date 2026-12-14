@@ -77,6 +77,11 @@ namespace Proje_Berk_Serdar
                 label4.Text = "Lütfen cinsiyet seçiniz!";
                 return;
             }
+            else if (comboBox1.Text==""&& comboBox2.Text == "")
+            {
+                label4.Text = "Lütfen cins ve tür seçeneğini boş bırakmayınız!";
+                return;
+            }
             if (!imageUploaded)
             {
                 label4.Text = "Lütfen Resim Yükleyiniz!";
@@ -124,7 +129,57 @@ namespace Proje_Berk_Serdar
 
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
+            if (comboBox1.Text == "Kedi")
+            {
+                comboBox2.Items.Clear();
 
+                Baglanti.baglanti.Open();
+
+                SqlCommand komut = new SqlCommand("SELECT KediCins FROM HayvanCins", Baglanti.baglanti);
+
+                SqlDataReader reader = komut.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    comboBox2.Items.Add(reader["KediCins"].ToString());
+                }
+                reader.Close();
+                Baglanti.baglanti.Close();
+            }
+            if (comboBox1.Text == "Köpek")
+            {
+                comboBox2.Items.Clear();
+
+                Baglanti.baglanti.Open();
+
+                SqlCommand komut = new SqlCommand("SELECT KöpekCins FROM HayvanCins", Baglanti.baglanti);
+
+                SqlDataReader reader = komut.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    comboBox2.Items.Add(reader["KöpekCins"].ToString());
+                }
+                reader.Close();
+                Baglanti.baglanti.Close();
+            }
+            if (comboBox1.Text == "Kuş")
+            {
+                comboBox2.Items.Clear();
+
+                Baglanti.baglanti.Open();
+
+                SqlCommand komut = new SqlCommand("SELECT KuşCins FROM HayvanCins", Baglanti.baglanti);
+
+                SqlDataReader reader = komut.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    comboBox2.Items.Add(reader["KuşCins"].ToString());
+                }
+                reader.Close();
+                Baglanti.baglanti.Close();
+            }
         }
     }
 }

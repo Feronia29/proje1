@@ -43,10 +43,16 @@ namespace Proje_Berk_Serdar
 
         private void Form5_Load(object sender, EventArgs e)
         {
+            comboBox1.Items.Clear();
 
-        Baglanti.baglanti.Open();
+            Baglanti.baglanti.Open();
 
-        SqlCommand komut = new SqlCommand("SELECT Hayvanİsim FROM HayvanKayit", Baglanti.baglanti);
+
+            
+
+        SqlCommand komut = new SqlCommand("SELECT Hayvanİsim FROM HayvanKayit WHERE HastaTc=@tc", Baglanti.baglanti);
+
+            komut.Parameters.AddWithValue("@tc", Form4.tcno);
 
         SqlDataReader oku = komut.ExecuteReader();
 
