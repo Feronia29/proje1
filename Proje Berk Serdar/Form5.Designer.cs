@@ -84,7 +84,7 @@
             // pictureBox3
             // 
             pictureBox3.BackColor = Color.MintCream;
-            pictureBox3.Location = new Point(518, 62);
+            pictureBox3.Location = new Point(566, 59);
             pictureBox3.Name = "pictureBox3";
             pictureBox3.Size = new Size(232, 192);
             pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
@@ -137,7 +137,7 @@
             // pictureBox6
             // 
             pictureBox6.Image = (Image)resources.GetObject("pictureBox6.Image");
-            pictureBox6.Location = new Point(518, 244);
+            pictureBox6.Location = new Point(566, 241);
             pictureBox6.Name = "pictureBox6";
             pictureBox6.Size = new Size(232, 10);
             pictureBox6.TabIndex = 40;
