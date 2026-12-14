@@ -156,6 +156,7 @@
             // 
             // pictureBox8
             // 
+            pictureBox8.BackColor = Color.Transparent;
             pictureBox8.Image = (Image)resources.GetObject("pictureBox8.Image");
             pictureBox8.Location = new Point(12, 12);
             pictureBox8.Name = "pictureBox8";
@@ -214,24 +215,26 @@
             // radioButton1
             // 
             radioButton1.AutoSize = true;
+            radioButton1.BackColor = Color.Transparent;
             radioButton1.Location = new Point(357, 308);
             radioButton1.Name = "radioButton1";
             radioButton1.Size = new Size(53, 19);
             radioButton1.TabIndex = 46;
             radioButton1.TabStop = true;
             radioButton1.Text = "Erkek";
-            radioButton1.UseVisualStyleBackColor = true;
+            radioButton1.UseVisualStyleBackColor = false;
             // 
             // radioButton2
             // 
             radioButton2.AutoSize = true;
+            radioButton2.BackColor = Color.Transparent;
             radioButton2.Location = new Point(357, 333);
             radioButton2.Name = "radioButton2";
             radioButton2.Size = new Size(44, 19);
             radioButton2.TabIndex = 47;
             radioButton2.TabStop = true;
             radioButton2.Text = "Dişi";
-            radioButton2.UseVisualStyleBackColor = true;
+            radioButton2.UseVisualStyleBackColor = false;
             // 
             // Form6
             // 
