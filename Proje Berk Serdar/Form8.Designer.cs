@@ -90,9 +90,9 @@
             // 
             button2.BackColor = Color.FromArgb(49, 77, 121);
             button2.ForeColor = Color.Snow;
-            button2.Location = new Point(671, 229);
+            button2.Location = new Point(373, 273);
             button2.Name = "button2";
-            button2.Size = new Size(75, 23);
+            button2.Size = new Size(88, 41);
             button2.TabIndex = 5;
             button2.Text = "Kaydet";
             button2.UseVisualStyleBackColor = false;
