@@ -62,7 +62,7 @@
             // 
             pictureBox1.BackColor = Color.Transparent;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(-4, -26);
+            pictureBox1.Location = new Point(-4, -5);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(321, 351);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
@@ -234,8 +234,8 @@
             Controls.Add(button1);
             Controls.Add(pictureBox3);
             Controls.Add(pictureBox2);
-            Controls.Add(pictureBox1);
             Controls.Add(pictureBox4);
+            Controls.Add(pictureBox1);
             Name = "Form5";
             Text = "Form5";
             Load += Form5_Load;

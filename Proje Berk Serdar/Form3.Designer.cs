@@ -48,7 +48,7 @@
             button1.BackColor = Color.FromArgb(49, 77, 121);
             button1.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             button1.ForeColor = Color.White;
-            button1.Location = new Point(381, 367);
+            button1.Location = new Point(416, 321);
             button1.Name = "button1";
             button1.Size = new Size(126, 47);
             button1.TabIndex = 1;
