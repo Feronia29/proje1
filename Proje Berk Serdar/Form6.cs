@@ -50,7 +50,7 @@ namespace Proje_Berk_Serdar
             {
                 dosyayolu = openFileDialog1.FileName;
 
-                pictureBox2.Image = Image.FromFile(dosyayolu);
+                pictureBox3.Image = Image.FromFile(dosyayolu);
                 imageUploaded = true;
             }
         }
@@ -77,6 +77,11 @@ namespace Proje_Berk_Serdar
                 label4.Text = "Lütfen cinsiyet seçiniz!";
                 return;
             }
+            else if (comboBox1.Text==""&& comboBox2.Text == "")
+            {
+                label4.Text = "Lütfen cins ve tür seçeneğini boş bırakmayınız!";
+                return;
+            }
             if (!imageUploaded)
             {
                 label4.Text = "Lütfen Resim Yükleyiniz!";
@@ -91,12 +96,15 @@ namespace Proje_Berk_Serdar
             yas = Convert.ToInt64(textBox2.Text);
             cins = comboBox1.SelectedText;
             tur = comboBox2.SelectedText;
+            byte[] fotograf = File.ReadAllBytes(dosyayolu);
+
 
             if (radioButton1.Checked == true) { cinsiyet = "Erkek"; } else { cinsiyet = "Dişi"; }
             Baglanti.baglanti.Open();
 
             SqlCommand komut = new SqlCommand(
-                "INSERT INTO HayvanKayit (Hayvanİsim,HastaTc,HayvanYaş,HayvanCins,HayvanTür,HayvanCinsiyet) VALUES (@isim,@tc,@yaş,@cins,@tür,@cinsiyet)", Baglanti.baglanti);
+                "INSERT INTO HayvanKayit (Hayvanİsim,HastaTc,HayvanYaş,HayvanCins,HayvanTür,HayvanCinsiyet,HayvanFoto) " +
+                "VALUES (@isim,@tc,@yaş,@cins,@tür,@cinsiyet,@foto)", Baglanti.baglanti);
 
             komut.Parameters.AddWithValue("@tc", Form4.tcno);
             komut.Parameters.AddWithValue("@isim", isim);
@@ -104,12 +112,15 @@ namespace Proje_Berk_Serdar
             komut.Parameters.AddWithValue("@cins", cins);
             komut.Parameters.AddWithValue("@tür", tur);
             komut.Parameters.AddWithValue("@cinsiyet", cinsiyet);
+            komut.Parameters.AddWithValue("@foto", fotograf);
 
             komut.ExecuteNonQuery();
 
             Baglanti.baglanti.Close();
             textBox1.Clear();
             textBox2.Clear();
+            comboBox1.Items.Clear();
+            comboBox2.Items.Clear();
             label4.Text = "";
             pictureBox2.Image = null;
 
@@ -124,7 +135,57 @@ namespace Proje_Berk_Serdar
 
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
+            if (comboBox1.Text == "Kedi")
+            {
+                comboBox2.Items.Clear();
 
+                Baglanti.baglanti.Open();
+
+                SqlCommand komut = new SqlCommand("SELECT KediCins FROM HayvanCins", Baglanti.baglanti);
+
+                SqlDataReader reader = komut.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    comboBox2.Items.Add(reader["KediCins"].ToString());
+                }
+                reader.Close();
+                Baglanti.baglanti.Close();
+            }
+            if (comboBox1.Text == "Köpek")
+            {
+                comboBox2.Items.Clear();
+
+                Baglanti.baglanti.Open();
+
+                SqlCommand komut = new SqlCommand("SELECT KöpekCins FROM HayvanCins", Baglanti.baglanti);
+
+                SqlDataReader reader = komut.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    comboBox2.Items.Add(reader["KöpekCins"].ToString());
+                }
+                reader.Close();
+                Baglanti.baglanti.Close();
+            }
+            if (comboBox1.Text == "Kuş")
+            {
+                comboBox2.Items.Clear();
+
+                Baglanti.baglanti.Open();
+
+                SqlCommand komut = new SqlCommand("SELECT KuşCins FROM HayvanCins", Baglanti.baglanti);
+
+                SqlDataReader reader = komut.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    comboBox2.Items.Add(reader["KuşCins"].ToString());
+                }
+                reader.Close();
+                Baglanti.baglanti.Close();
+            }
         }
     }
 }

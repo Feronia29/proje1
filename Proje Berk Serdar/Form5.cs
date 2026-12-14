@@ -43,10 +43,16 @@ namespace Proje_Berk_Serdar
 
         private void Form5_Load(object sender, EventArgs e)
         {
+            comboBox1.Items.Clear();
 
-        Baglanti.baglanti.Open();
+            Baglanti.baglanti.Open();
 
-        SqlCommand komut = new SqlCommand("SELECT Hayvanİsim FROM HayvanKayit", Baglanti.baglanti);
+
+            
+
+        SqlCommand komut = new SqlCommand("SELECT Hayvanİsim FROM HayvanKayit WHERE HastaTc=@tc", Baglanti.baglanti);
+
+            komut.Parameters.AddWithValue("@tc", Form4.tcno);
 
         SqlDataReader oku = komut.ExecuteReader();
 
@@ -64,6 +70,26 @@ namespace Proje_Berk_Serdar
 
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
+            Baglanti.baglanti.Open();
+
+            SqlCommand komut = new SqlCommand("SELECT HayvanFoto from HayvanKayit WHERE HastaTc = @tc", Baglanti.baglanti);
+
+            komut.Parameters.AddWithValue("@tc", Form4.tcno);
+
+            SqlDataReader oku = komut.ExecuteReader();
+
+            while (oku.Read())
+            {
+                byte[] fotograf = oku("HayvanFoto").ToString();
+            }
+
+            Baglanti.baglanti.Close();
+
+            using (MemoryStream ms = new MemoryStream(fotograf))    
+            {
+                pictureBox1.Image = Image.FromStream(ms);
+            }
+
             dataGridView1.Visible = true;
             dataGridView2.Visible = true;
             dataGridView3.Visible = true;
