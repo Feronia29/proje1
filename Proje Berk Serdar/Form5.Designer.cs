@@ -39,6 +39,7 @@
             pictureBox6 = new PictureBox();
             dataGridView1 = new DataGridView();
             Column1 = new DataGridViewTextBoxColumn();
+            Column4 = new DataGridViewTextBoxColumn();
             dataGridView2 = new DataGridView();
             Column2 = new DataGridViewTextBoxColumn();
             dataGridView3 = new DataGridView();
@@ -62,7 +63,7 @@
             // 
             pictureBox1.BackColor = Color.Transparent;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(-4, -26);
+            pictureBox1.Location = new Point(-4, -5);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(321, 351);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
@@ -87,7 +88,6 @@
             pictureBox3.Location = new Point(518, 62);
             pictureBox3.Name = "pictureBox3";
             pictureBox3.Size = new Size(232, 192);
-            pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox3.TabIndex = 25;
             pictureBox3.TabStop = false;
             // 
@@ -147,7 +147,7 @@
             // 
             dataGridView1.BackgroundColor = Color.White;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Column1 });
+            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Column1, Column4 });
             dataGridView1.Location = new Point(260, 388);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
@@ -160,6 +160,11 @@
             Column1.MinimumWidth = 6;
             Column1.Name = "Column1";
             Column1.Width = 125;
+            // 
+            // Column4
+            // 
+            Column4.HeaderText = "Column4";
+            Column4.Name = "Column4";
             // 
             // dataGridView2
             // 
@@ -234,8 +239,8 @@
             Controls.Add(button1);
             Controls.Add(pictureBox3);
             Controls.Add(pictureBox2);
-            Controls.Add(pictureBox1);
             Controls.Add(pictureBox4);
+            Controls.Add(pictureBox1);
             Name = "Form5";
             Text = "Form5";
             Load += Form5_Load;
@@ -271,5 +276,6 @@
         private PictureBox pictureBox7;
         private PictureBox pictureBox8;
         private DataGridViewTextBoxColumn Column3;
+        private DataGridViewTextBoxColumn Column4;
     }
 }

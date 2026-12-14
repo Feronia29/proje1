@@ -70,7 +70,7 @@
             button1.Cursor = Cursors.Hand;
             button1.Font = new Font("Segoe UI", 11.25F);
             button1.ForeColor = Color.Snow;
-            button1.Location = new Point(638, 204);
+            button1.Location = new Point(577, 238);
             button1.Name = "button1";
             button1.Size = new Size(102, 49);
             button1.TabIndex = 24;
@@ -81,9 +81,9 @@
             // pictureBox2
             // 
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(600, 185);
+            pictureBox2.Location = new Point(502, 219);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(177, 13);
+            pictureBox2.Size = new Size(232, 13);
             pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox2.TabIndex = 25;
             pictureBox2.TabStop = false;
@@ -91,10 +91,10 @@
             // pictureBox3
             // 
             pictureBox3.BackColor = Color.Azure;
-            pictureBox3.Location = new Point(600, 46);
+            pictureBox3.Location = new Point(502, 32);
             pictureBox3.Name = "pictureBox3";
-            pictureBox3.Size = new Size(177, 143);
-            pictureBox3.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox3.Size = new Size(232, 192);
+            pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox3.TabIndex = 26;
             pictureBox3.TabStop = false;
             // 
@@ -156,6 +156,7 @@
             // 
             // pictureBox8
             // 
+            pictureBox8.BackColor = Color.Transparent;
             pictureBox8.Image = (Image)resources.GetObject("pictureBox8.Image");
             pictureBox8.Location = new Point(12, 12);
             pictureBox8.Name = "pictureBox8";
@@ -174,7 +175,7 @@
             button2.BackColor = Color.FromArgb(49, 77, 121);
             button2.Font = new Font("Segoe UI", 11.25F);
             button2.ForeColor = Color.Snow;
-            button2.Location = new Point(638, 264);
+            button2.Location = new Point(577, 303);
             button2.Name = "button2";
             button2.Size = new Size(102, 49);
             button2.TabIndex = 42;
@@ -214,24 +215,26 @@
             // radioButton1
             // 
             radioButton1.AutoSize = true;
-            radioButton1.Location = new Point(357, 308);
+            radioButton1.BackColor = Color.Transparent;
+            radioButton1.Location = new Point(358, 308);
             radioButton1.Name = "radioButton1";
             radioButton1.Size = new Size(53, 19);
             radioButton1.TabIndex = 46;
             radioButton1.TabStop = true;
             radioButton1.Text = "Erkek";
-            radioButton1.UseVisualStyleBackColor = true;
+            radioButton1.UseVisualStyleBackColor = false;
             // 
             // radioButton2
             // 
             radioButton2.AutoSize = true;
-            radioButton2.Location = new Point(357, 333);
+            radioButton2.BackColor = Color.Transparent;
+            radioButton2.Location = new Point(358, 333);
             radioButton2.Name = "radioButton2";
             radioButton2.Size = new Size(44, 19);
             radioButton2.TabIndex = 47;
             radioButton2.TabStop = true;
             radioButton2.Text = "Dişi";
-            radioButton2.UseVisualStyleBackColor = true;
+            radioButton2.UseVisualStyleBackColor = false;
             // 
             // Form6
             // 
@@ -254,10 +257,10 @@
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(textBox1);
-            Controls.Add(pictureBox3);
             Controls.Add(pictureBox2);
             Controls.Add(button1);
             Controls.Add(pictureBox1);
+            Controls.Add(pictureBox3);
             Name = "Form6";
             Text = "Form2";
             Load += Form6_Load;

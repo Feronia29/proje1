@@ -33,7 +33,6 @@
             textBox2 = new TextBox();
             textBox3 = new TextBox();
             textBox4 = new TextBox();
-            button1 = new Button();
             button2 = new Button();
             label1 = new Label();
             label2 = new Label();
@@ -44,10 +43,10 @@
             dataGridView1 = new DataGridView();
             GeçmişHastalıklar = new DataGridViewTextBoxColumn();
             dataGridView2 = new DataGridView();
-            YaklaşanAşılar = new DataGridViewTextBoxColumn();
             dataGridView3 = new DataGridView();
             GeçmişAşılar = new DataGridViewTextBoxColumn();
             pictureBox2 = new PictureBox();
+            YaklaşanAşılar = new DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridView2).BeginInit();
@@ -82,18 +81,6 @@
             textBox4.Name = "textBox4";
             textBox4.Size = new Size(100, 23);
             textBox4.TabIndex = 3;
-            // 
-            // button1
-            // 
-            button1.BackColor = Color.FromArgb(49, 77, 121);
-            button1.ForeColor = Color.Snow;
-            button1.Location = new Point(671, 139);
-            button1.Name = "button1";
-            button1.Size = new Size(75, 23);
-            button1.TabIndex = 4;
-            button1.Text = "Bul";
-            button1.UseVisualStyleBackColor = false;
-            button1.Click += button1_Click;
             // 
             // button2
             // 
@@ -203,13 +190,6 @@
             dataGridView2.Size = new Size(142, 145);
             dataGridView2.TabIndex = 13;
             // 
-            // YaklaşanAşılar
-            // 
-            YaklaşanAşılar.HeaderText = "Yaklaşan Aşılar";
-            YaklaşanAşılar.MinimumWidth = 6;
-            YaklaşanAşılar.Name = "YaklaşanAşılar";
-            YaklaşanAşılar.Width = 125;
-            // 
             // dataGridView3
             // 
             dataGridView3.BackgroundColor = Color.White;
@@ -240,6 +220,13 @@
             pictureBox2.TabStop = false;
             pictureBox2.Click += pictureBox2_Click;
             // 
+            // YaklaşanAşılar
+            // 
+            YaklaşanAşılar.HeaderText = "Yaklaşan Aşılar";
+            YaklaşanAşılar.MinimumWidth = 6;
+            YaklaşanAşılar.Name = "YaklaşanAşılar";
+            YaklaşanAşılar.Width = 125;
+            // 
             // Form8
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -258,7 +245,6 @@
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(button2);
-            Controls.Add(button1);
             Controls.Add(textBox4);
             Controls.Add(textBox3);
             Controls.Add(textBox2);
@@ -281,7 +267,6 @@
         private TextBox textBox2;
         private TextBox textBox3;
         private TextBox textBox4;
-        private Button button1;
         private Button button2;
         private Label label1;
         private Label label2;
@@ -294,7 +279,7 @@
         private DataGridView dataGridView3;
         private PictureBox pictureBox2;
         private DataGridViewTextBoxColumn GeçmişHastalıklar;
-        private DataGridViewTextBoxColumn YaklaşanAşılar;
         private DataGridViewTextBoxColumn GeçmişAşılar;
+        private DataGridViewTextBoxColumn YaklaşanAşılar;
     }
 }

@@ -8,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.IO;
 
 namespace Proje_Berk_Serdar
 {
@@ -15,9 +16,9 @@ namespace Proje_Berk_Serdar
     {
         public Form5()
         {
-            InitializeComponent(); 
+            InitializeComponent();
         }
-                        public class Baglanti
+        public class Baglanti
         {
             public static SqlConnection baglanti = new SqlConnection(
                 @"Data Source=localhost\SQLEXPRESS;
@@ -25,7 +26,7 @@ namespace Proje_Berk_Serdar
                     Integrated Security=True;
                     TrustServerCertificate=True;");
         }
-        
+
 
         private void pictureBox2_Click(object sender, EventArgs e)
         {
@@ -48,31 +49,9 @@ namespace Proje_Berk_Serdar
             Baglanti.baglanti.Open();
 
 
-            
 
-        SqlCommand komut = new SqlCommand("SELECT Hayvanİsim FROM HayvanKayit WHERE HastaTc=@tc", Baglanti.baglanti);
 
-            komut.Parameters.AddWithValue("@tc", Form4.tcno);
-
-        SqlDataReader oku = komut.ExecuteReader();
-
-            while (oku.Read())
-            {
-                comboBox1.Items.Add(oku["Hayvanİsim"].ToString());
-            }
-            oku.Close();
-
-        Baglanti.baglanti.Close();
-
-        
-
-        }
-
-        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
-        {
-            Baglanti.baglanti.Open();
-
-            SqlCommand komut = new SqlCommand("SELECT HayvanFoto from HayvanKayit WHERE HastaTc = @tc", Baglanti.baglanti);
+            SqlCommand komut = new SqlCommand("SELECT Hayvanİsim FROM HayvanKayit WHERE HastaTc=@tc", Baglanti.baglanti);
 
             komut.Parameters.AddWithValue("@tc", Form4.tcno);
 
@@ -80,19 +59,50 @@ namespace Proje_Berk_Serdar
 
             while (oku.Read())
             {
-                byte[] fotograf = oku("HayvanFoto").ToString();
+                comboBox1.Items.Add(oku["Hayvanİsim"].ToString());
             }
+            oku.Close();
 
             Baglanti.baglanti.Close();
 
-            using (MemoryStream ms = new MemoryStream(fotograf))    
+
+
+        }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            Baglanti.baglanti.Open();
+            byte[] fotograf = null;
+
+            SqlCommand komut = new SqlCommand("SELECT HayvanFoto from HayvanKayit WHERE HastaTc = @tc AND Hayvanİsim = @isim", Baglanti.baglanti);
+
+            komut.Parameters.AddWithValue("@tc", Form4.tcno);
+            komut.Parameters.AddWithValue("@isim", comboBox1.SelectedItem.ToString());
+
+            SqlDataReader oku = komut.ExecuteReader();
+
+            if ((oku.Read() && !oku.IsDBNull(0)))
             {
-                pictureBox1.Image = Image.FromStream(ms);
+                fotograf = (byte[])oku["HayvanFoto"];
+
+                using (MemoryStream ms = new MemoryStream(fotograf))
+                {
+                    pictureBox3.Image = Image.FromStream(ms);
+                }
             }
+
+
+
+            Baglanti.baglanti.Close();
 
             dataGridView1.Visible = true;
             dataGridView2.Visible = true;
             dataGridView3.Visible = true;
+        }
+
+        private void pictureBox3_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

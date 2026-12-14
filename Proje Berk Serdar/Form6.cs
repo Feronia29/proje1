@@ -33,6 +33,7 @@ namespace Proje_Berk_Serdar
         public static string tur = "";
         public static string cinsiyet = "";
 
+
         public static string dosyayolu = "";
         int x;
         public bool imageUploaded = false;
@@ -97,6 +98,7 @@ namespace Proje_Berk_Serdar
             cins = comboBox1.SelectedText;
             tur = comboBox2.SelectedText;
             byte[] fotograf = File.ReadAllBytes(dosyayolu);
+
 
 
             if (radioButton1.Checked == true) { cinsiyet = "Erkek"; } else { cinsiyet = "Dişi"; }
